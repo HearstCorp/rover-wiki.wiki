@@ -17,6 +17,7 @@ For /articles endpoint, we also need to store the inline images in Rover, eg: [i
 
 ## top story
 
+## related_videos
 
 ## recipe 
 
