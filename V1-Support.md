@@ -13,7 +13,7 @@ So Rover needs to store the original cut and the largest landscape cuts for each
 For /articles endpoint, we also need to store the inline images in Rover, eg: [image align="left" id="12345"]
 
 
-## top story ?
+## top story
 
 
 ## recipe 
