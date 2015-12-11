@@ -22,10 +22,11 @@ need to get the detailed info and store into Rover when migrating.
 ## top story
 
 https://cosmopolitan.hearst.io/api/v1/top_story?_key=f93phs2uk3d6sjerqzz52dyt
-{
-  "count": 1,
-  "items": [
+
     {
+       "count": 1,
+       "items": [
+       {
       "title": "",
       "promo_image": "",
       "promo_url": "",
@@ -34,10 +35,10 @@ https://cosmopolitan.hearst.io/api/v1/top_story?_key=f93phs2uk3d6sjerqzz52dyt
       "id": "50668",
       "type": "article",
       "livecast_playlist": ""
+      }
+     ],
+     "_version": "v1"
     }
-  ],
-  "_version": "v1"
-}
 
 ## related_videos
 
