@@ -26,17 +26,17 @@ https://cosmopolitan.hearst.io/api/v1/top_story?_key=f93phs2uk3d6sjerqzz52dyt
     {
        "count": 1,
        "items": [
-       {
-      "title": "",
-      "promo_image": "",
-      "promo_url": "",
-      "label": "Must-Read:",
-      "label_url": "",
-      "id": "50668",
-      "type": "article",
-      "livecast_playlist": ""
-      }
-     ],
+           {
+              "title": "",
+              "promo_image": "",
+              "promo_url": "",
+              "label": "Must-Read:",
+              "label_url": "",
+              "id": "50668",
+              "type": "article",
+              "livecast_playlist": ""
+           }
+        ],
      "_version": "v1"
     }
 
