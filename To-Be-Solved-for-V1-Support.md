@@ -14,14 +14,22 @@ https://github.com/Hearst-Digital/rams-themes-base/blob/develop/filters/images.p
 
 https://cosmopolitan.hearst.io/api/v1/articles?visibility=1&all_images=1&get_image_cuts=1&ignore_cache=0&limit=10&order_by=date+desc&_key=nftgzcqgrvh978bjsxbabm3v
 
+### proposed solutions
 
+1. like V1, add the images_children table to keep the cropped cuts;
+
+2. store the cropped cuts in images table, store the relation between original cuts and cropped cuts in metadata;
 
 ## image shortcodes
 
-For /articles endpoint, we also need to store the inline images in Rover, eg: [image align="left" id="12345"]
+short codes are embedded in the article body, eg: [image align="left" id="12345"].
+need to get the detailed info and store into Rover when migrating.
 
+for Rover, when saving the article, also need to parse the body and extract the short codes and save the detailed info for the image.
 
 ## top story
+
+
 
 ## related_videos
 
