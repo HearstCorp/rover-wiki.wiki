@@ -1,3 +1,5 @@
+This page keeps a list of fields 
+
 ## image cuts
 
 sample outputs for an article: https://cosmopolitan.hearst.io/api/v1/articles?visibility=1&all_images=1&get_image_cuts=1&ignore_cache=0&limit=10&order_by=date+desc&_key=nftgzcqgrvh978bjsxbabm3v
