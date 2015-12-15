@@ -17,7 +17,10 @@ https://cosmopolitan.hearst.io/api/v1/articles?visibility=1&all_images=1&get_ima
 ## image shortcodes
 
 short codes are embedded in the article body, eg: [image align="left" id="12345"].
-need to get the detailed info and store into Rover when migrating.
+need to get the detailed image info and store into Rover when migrating or editing.
+
+shortcode service: https://github.com/Hearst-Hatchery/tyrion
+provides trans between shortcode & embed.
 
 ## top story
 
