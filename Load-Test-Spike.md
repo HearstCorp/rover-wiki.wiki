@@ -21,17 +21,32 @@ Goal is to test the Rover infrastructure, and push to the limit. No fastly or ot
    # different requests (article, content, galleries, ...), starting from 50 concurrent users. 
    then increase the #RPS 
 
+Requirements:
+   * data
+   * requests distribution (NewRelic, Kibana?)
+
 #### write testing 
+   different requests to insert or update (content, article, ...), starting from 50 concurrent users.
+   then increase
 
-#### mixed testing
-   use different read/write ratio
+   * test 1: write into the same table
+   * test 2: mixed writes into different tables
 
+Requirements:
+   * write distribution (?)
+
+#### read/write testing 
+   use different read/write ratio on one endpoint
+
+Requirements:
+   * data
 
 # App Health Load Testing
 
 Integrated into CI pipeline, more on app health. If any bad data which fails to meet the baseline, won't be allowed to merge.
 
-#### set the baseline, like #requests, #errorrate etc
+Requirements:
+   set the baseline, like #requests, #errorrate etc (from Grafana)
 
 
 # CDN Load Testing
