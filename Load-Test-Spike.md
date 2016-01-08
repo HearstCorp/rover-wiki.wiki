@@ -5,6 +5,41 @@
 According to various statistics, web application performance is affecting the bottom line of online businesses. 40% will abandon a web page if it takes more than three seconds to load ([Akami, 2009](https://www.akamai.com/us/en/about/news/index.jsp)),
 88% of online consumers are less likely to return to a site after a bad experience([Gomez, 2010](http://www.mcrinc.com/Documents/Newsletters/201110_why_web_performance_matters.pdf)). The average web page has almost doubled in size since 2010. At same time mobile web browsing accounted for near 50% in 2015 ([Clickz, 2015] (https://www.clickz.com/clickz/column/2388915/why-mobile-web-still-matters-in-2015)). It is clear to see that page load time is a key performance indicator and load/stress testing is business critical. By using in-line automated load testing approach, businesses and teams can avoid performance related issues. 
 
+# Requests on Prod
+
+The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM for the 25 sites on Gravana.
+
+site| peak hit (per 5 sec) | peak miss (per 5 sec)
+----| ---------------------|-----------------------
+cos | 3788 | 640
+mac | 3577 | 569
+esq | 775  | 182
+clv | 736 | 112
+hbz | 671 | 139
+pop | 600 | 891
+ell | 551 | 154
+sev | 544 | 142
+ghk | 425 | 201
+del | 254 | 106
+wdy | 232 | 92
+hbu | 195 | 91
+rbk | 182 | 86
+roa | 181 | 63
+edc | 113 | 115
+toc | 83 | 59
+ver | 54  | 76
+bpc | 33  | 29
+lnl | 24 | 11
+doz | 19 | 22
+ssp | 10 | 9
+cad | 5 | 12 
+mos | 1 | 2
+ssu | 0 | 1
+total| 13054 = 2611/s | 3812 = 763/s
+
+need to check the peak number from Kibana to find out the real 'peak'.
+
+
 # Infrastructure Load Testing
 
 Main goal is to test the whole stack of Rover functions well.
