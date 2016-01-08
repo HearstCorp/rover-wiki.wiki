@@ -46,13 +46,15 @@ Main goal is to test the whole stack of Rover functions well.
 
 ## plan 1: RDS testing
 
-create a few boxes to hit the DB directly
+create a few boxes to hit the DB directly, with pure read, pure write and read/write.
 
-## plan 2: Rover testing
+this will serve as a baseline for the future Rover tests.
+
+## plan 2: Rover testing without caching
 
 Goal is to test the Rover infrastructure, and push to the limit. No fastly or other caching available.
 
-#### read testing without fastly
+#### read testing
    # different requests (article, content, galleries, ...), starting from 50 concurrent users. 
    then increase the #RPS 
 
@@ -76,7 +78,7 @@ Requirements:
 Requirements:
    * data
 
-# App Health Load Testing
+# App Health Load Testing (no caching)
 
 Integrated into CI pipeline, more on app health. If any bad data which fails to meet the baseline, won't be allowed to merge.
 
