@@ -44,7 +44,12 @@ mos | 1 | 2
 ssu | 0 | 1
 total| 13054  | 3812 
 
-Unfortunately, we don't have much holiday data at hand, only Dec 28, 2015 - Dec 31, 2015. Would assume that the real traffic increased before/around Christmas time.
+Unfortunately, we don't have much holiday data at hand, only Dec 28, 2015 - Dec 31, 2015. Assume that the real traffic **doubled** before/around Christmas time, also assume that we have **50%** increase of visits. So the requests per second used in Rover load test would be:
+
+#RPS      | for cosmo  | for all
+----------| -----------|----------
+no cache  | 384        |  2286
+with cache| 2655       | 10119
  
 
 # Infrastructure Load Testing
