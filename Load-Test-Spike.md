@@ -9,7 +9,7 @@ According to various statistics, web application performance is affecting the bo
 
 The following chart is from Kibana:
 
-
+![](http://kibana.hdmtools.com/app/kibana#/visualize/edit/hit-slash-miss?_g=(refreshInterval:(display:Off,pause:!f,value:0),time:(from:now%2FM,mode:quick,to:now))&_a=(filters:!(),linked:!f,query:(query_string:(analyze_wildcard:!t,query:'type:%22fastly%22')),uiState:(),vis:(aggs:!((id:'1',params:(),schema:metric,type:count),(id:'2',params:(customInterval:'2h',extended_bounds:(),field:'@timestamp',interval:h,min_doc_count:1),schema:segment,type:date_histogram),(id:'3',params:(field:XCACHE,order:desc,orderBy:'1',size:5),schema:group,type:terms)),listeners:(),params:(addLegend:!t,addTimeMarker:!f,addTooltip:!t,defaultYExtents:!f,drawLinesBetweenPoints:!t,interpolate:linear,radiusRatio:9,scale:linear,setYExtents:!f,shareYAxis:!t,showCircles:!t,smoothLines:!f,times:!(),yAxis:()),type:line)))
 
 
 The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM for the 25 sites on Gravana.
