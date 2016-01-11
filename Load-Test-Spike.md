@@ -11,7 +11,7 @@ The following data is from Kibana. [Jan 1 - 10, 2016](http://kibana.hdmtools.com
 
 time range | Jan 1, 2016 - Jan 10, 2016 | Dec 28 - 31, 2015 | Jan 5, 2016 2pm-5pm
 -----------| ---------------------------|-------------------|----------------------
-peak hit   |  3,543,693 / hour          | 3,424,909 / hour     |62,759 / min
+peak hit   |  3,543,693 / hour          | 3,424,909 / hour    |62,759 / min
 peak miss  |  1,270,021 / hour          | 892,679 / hour      |27,561 / min
 
 The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM for the 25 sites on Gravana.
