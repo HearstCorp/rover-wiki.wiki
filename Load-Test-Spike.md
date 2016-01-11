@@ -9,10 +9,12 @@ According to various statistics, web application performance is affecting the bo
 
 The following data is from Kibana. [Jan 1 - 10, 2016](http://kibana.hdmtools.com/app/kibana#/visualize/edit/hit-slash-miss?_g=(refreshInterval:(display:Off,pause:!f,value:0),time:(from:now%2FM,mode:quick,to:now))&_a=(filters:!(),linked:!f,query:(query_string:(analyze_wildcard:!t,query:'type:%22fastly%22')),uiState:(),vis:(aggs:!((id:'1',params:(),schema:metric,type:count),(id:'2',params:(customInterval:'2h',extended_bounds:(),field:'@timestamp',interval:h,min_doc_count:1),schema:segment,type:date_histogram),(id:'3',params:(field:XCACHE,order:desc,orderBy:'1',size:5),schema:group,type:terms)),listeners:(),params:(addLegend:!t,addTimeMarker:!f,addTooltip:!t,defaultYExtents:!f,drawLinesBetweenPoints:!t,interpolate:linear,radiusRatio:9,scale:linear,setYExtents:!f,shareYAxis:!t,showCircles:!t,smoothLines:!f,times:!(),yAxis:()),type:line))), [Jan 5](http://kibana.hdmtools.com/app/kibana#/visualize/edit/hit-slash-miss-Jan-5?_g=(refreshInterval:(display:Off,pause:!f,value:0),time:(from:'2016-01-05T19:00:00.000Z',mode:absolute,to:'2016-01-05T23:50:04.022Z'))&_a=(filters:!(),linked:!f,query:(query_string:(analyze_wildcard:!t,query:'type:%22fastly%22')),uiState:(),vis:(aggs:!((id:'1',params:(),schema:metric,type:count),(id:'2',params:(customInterval:'2h',extended_bounds:(),field:'@timestamp',interval:m,min_doc_count:1),schema:segment,type:date_histogram),(id:'3',params:(field:XCACHE,order:desc,orderBy:'1',size:5),schema:group,type:terms)),listeners:(),params:(addLegend:!t,addTimeMarker:!f,addTooltip:!t,defaultYExtents:!f,drawLinesBetweenPoints:!t,interpolate:linear,radiusRatio:9,scale:linear,setYExtents:!f,shareYAxis:!t,showCircles:!t,smoothLines:!f,times:!(),yAxis:()),type:line)))
 
-time range | Jan 1, 2016 - Jan 10, 2016 | Dec 28 - 31, 2015 | Jan 5, 2016 2pm-5pm
+time range | Jan 1, 2016 - Jan 10, 2016 | Dec 28 - 31, 2015 | Jan 5, 2016 12pm-5pm
 -----------| ---------------------------|-------------------|----------------------
 peak hit   |  3,543,693 / hour          | 3,424,909 / hour    |62,759 / min
 peak miss  |  1,270,021 / hour          | 892,679 / hour      |27,561 / min
+peak hit cos |  1,093,841 / hour        |  795,471 / hour     | 16,375 / min
+peak miss cos |  206,445 / hour         |  187,659 / hour     | 3,960 / min
 
 The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM for the 25 sites on Gravana.
 
