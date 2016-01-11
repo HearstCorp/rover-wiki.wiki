@@ -16,7 +16,7 @@ peak miss  |  1,270,021 / hour          | 892,679 / hour      |27,561 / min
 peak hit cos |  1,093,841 / hour        |  795,471 / hour     | 16,375 / min
 peak miss cos |  206,445 / hour         |  187,659 / hour     | 3,960 / min
 
-The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM for the 25 sites on Gravana.
+The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM on Gravana.
 
 site| peak hit (per 5 sec) | peak miss (per 5 sec)
 ----| ---------------------|-----------------------
