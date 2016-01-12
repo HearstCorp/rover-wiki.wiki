@@ -16,7 +16,7 @@ peak miss  |  1,270,021 / hour          | 892,679 / hour      |27,561 / min
 peak hit cos |  1,093,841 / hour        |  795,471 / hour     | 16,375 / min
 peak miss cos |  206,445 / hour         |  187,659 / hour     | 3,960 / min
 
-The following data is collected on Jan 8, 2016, between 3:30 and 4:30PM on Gravana.
+Seems the finer the unit, the higher the requests. That makes sense, cause the requests are not evenly distributed over time. Trying to check Gravana for some number per second. And the following data is collected on Jan 8, 2016, between 3:30 and 4:30PM on Gravana.
 
 site| peak hit (per 5 sec) | peak miss (per 5 sec)
 ----| ---------------------|-----------------------
@@ -46,9 +46,9 @@ mos | 1 | 2
 ssu | 0 | 1
 total| 13054  | 3812 
 
-Unfortunately, we don't have much holiday data at hand, only Dec 28, 2015 - Dec 31, 2015. Assume that the real traffic **doubled** before/around Christmas time, also assume that we have **50%** increase of visits in 2016. So the requests per second used in Rover load test would be:
+Unfortunately, we don't have much holiday data right now (only 14 days data stored). Assume that the real traffic **doubled** before/around Christmas time, also assume that we have **50%** increase of visits in 2016. So the requests per second would peak at:
 
- RPS      | for cosmo  | for all
+ RPS peak | for cosmo  | for all
 ----------| -----------|----------
 no cache  | 384        |  2286
 with cache| 2655       | 10119
