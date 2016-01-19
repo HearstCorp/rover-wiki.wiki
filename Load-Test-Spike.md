@@ -34,6 +34,8 @@ create a few boxes to hit the DB directly, with pure read, pure write and read/w
 
 this will serve as a baseline for the future Rover tests.
 
+Hardware: 1 master + 3 readonly. each box is db.m4.xlarge (4cpu, 13ECU, 16GB). after migration, max_connections=528. 
+
 ### pgbench test 1: readonly, select * from content order by created_at limit 25;
 
 *results*: not good. high latency, low throughput, around 300 tps. Turns out that there is no index on created_at yet.
