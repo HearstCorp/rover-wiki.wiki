@@ -40,7 +40,7 @@ config | val
 ----|----
 shared_buffers | 4058040 kb 
 effective_cache_size | 8116088 kb 
-checkpoint_segment | 
+checkpoint_segments | 16
 checkpoint_completion_target | 0.9
 default_statistics_target | 100
 work_mem |  4M
