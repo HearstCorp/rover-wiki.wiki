@@ -45,13 +45,13 @@ Hardware: 1 master + 3 readonly. each box is db.m4.xlarge (4cpu, 13ECU, 16GB). a
 
 for 64 connections on 8 threads, trying select from different tables in 60s:
 
-test query | #transactions processed total | latency avg (ms) | tps (including conn establishing) | tps (exclude conn estab)
--------| ------|-----|------| -----------
-select * from content limit 25; (51119 total) | 59639	 | 64.387  |	990.1  |	990.52
-select * from categories limit 25; (85 total) |	315154	| 12.185 |	5251.4	| 5252.67
-select * from images limit 25; (101810 total) |	160126	| 23.981 |	2667.89 |	2668.55
+test query | #transactions processed total | latency avg (ms) | tps (including conn establishing) | tps (exclude conn estab)  | bytes_per_row
+-------| ------|-----|------| -----------|--------
+select * from content limit 25; (51119 total) | 59639	 | 64.387  |	990.1  |	990.52 | 5228
+select * from categories limit 25; (85 total) |	315154	| 12.185 |	5251.4	| 5252.67  |   82
+select * from images limit 25; (101810 total) |	160126	| 23.981 |	2667.89 |	2668.55  | 1444
   
-??
+*answer* the table performance depends on row size of each table. 
 
 ### pgbench test 3: readonly, on content
 
