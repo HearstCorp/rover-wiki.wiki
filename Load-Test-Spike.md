@@ -16,42 +16,12 @@ peak miss  |  1,270,021 / hour          | 892,679 / hour      |27,561 / min
 peak hit cos |  1,093,841 / hour        |  795,471 / hour     | 16,375 / min
 peak miss cos |  206,445 / hour         |  187,659 / hour     | 3,960 / min
 
-Seems the finer the unit, the higher the requests. That makes sense, cause the requests are not evenly distributed over time. Trying to check Gravana for some number per second. And the following data is collected on Jan 8, 2016, between 3:30 and 4:30PM on Gravana.
+Seems the finer the unit, the higher the requests. That makes sense, cause the requests are not evenly distributed over time. Unfortunately, we don't have much holiday data (only 14 days data stored). Assume that the real traffic **doubled** before/around Christmas time, also assume that we have **50%** increase of visits in 2016. So the requests per min would peak at:
 
-site| peak hit (per 5 sec) | peak miss (per 5 sec)
-----| ---------------------|-----------------------
-cos | 3788 | 640
-mac | 3577 | 569
-esq | 775  | 182
-clv | 736 | 112
-hbz | 671 | 139
-pop | 600 | 891
-ell | 551 | 154
-sev | 544 | 142
-ghk | 425 | 201
-del | 254 | 106
-wdy | 232 | 92
-hbu | 195 | 91
-rbk | 182 | 86
-roa | 181 | 63
-edc | 113 | 115
-toc | 83 | 59
-ver | 54  | 76
-bpc | 33  | 29
-lnl | 24 | 11
-doz | 19 | 22
-ssp | 10 | 9
-cad | 5 | 12 
-mos | 1 | 2
-ssu | 0 | 1
-total| 13054  | 3812 
-
-Unfortunately, we don't have much holiday data right now (only 14 days data stored). Assume that the real traffic **doubled** before/around Christmas time, also assume that we have **50%** increase of visits in 2016. So the requests per second would peak at:
-
- RPS peak | for cosmo  | for all
+ Req peak | for cosmo  | for all
 ----------| -----------|----------
-no cache  | 384        |  2286
-with cache| 2655       | 10119
+no cache  | 11880/m = 198/s      | 82683/m = 1378/s
+with cache| 61005/m = 1017/s       | 270960/m = 4516/s
  
 
 # Infrastructure Load Testing
