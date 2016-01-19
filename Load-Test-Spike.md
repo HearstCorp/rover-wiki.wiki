@@ -39,7 +39,7 @@ this will serve as a baseline for the future Rover tests.
 *results*: not good. high latency, low throughput, around 300 tps. Turns out that there is no index on created_at yet.
 
 
-### pgbench test 2: readonly, no order by
+### pgbench test 2: readonly, simple select from
 
 for 64 connections on 8 threads, trying select from different tables in 60s:
 
@@ -49,7 +49,12 @@ select * from content limit 25; (51119 total) | 59639	 | 64.387  |	990.1  |	990.
 select * from categories limit 25; (85 total) |	315154	| 12.185 |	5251.4	| 5252.67
 select * from images limit 25; (101810 total) |	160126	| 23.981 |	2667.89 |	2668.55
   
+??
 
+### pgbench test 3: readonly, on content
+
+
+### pgbench test 4: 
 
 
 ## plan 2: Rover testing without caching
