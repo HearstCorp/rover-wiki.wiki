@@ -36,6 +36,16 @@ this will serve as a baseline for the future Rover tests.
 
 Hardware: 1 master + 3 readonly. each box is db.m4.xlarge (4cpu, 13ECU, 16GB). after migration, max_connections=528. 
 
+config | val 
+----|----
+shared_buffers | 4058040 kb 
+effective_cache_size | 8116088 kb 
+checkpoint_segment | 
+checkpoint_completion_target | 0.9
+default_statistics_target | 100
+work_mem |  4M
+maintainance_work_mem |
+
 ### pgbench test 1: readonly, select * from content order by created_at limit 25;
 
 *results*: not good. high latency, low throughput, around 300 tps. Turns out that there is no index on created_at yet.
