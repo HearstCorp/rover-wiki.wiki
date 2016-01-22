@@ -1,3 +1,5 @@
+# Rover Content API
+
 ![Rover](https://github.com/HearstCorp/rover/blob/develop/docs/img/rover.jpg)
 
 The Rover API is a service that provides resources for retrieving and managing various types of 
