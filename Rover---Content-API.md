@@ -1,6 +1,6 @@
 ![Rover](https://github.com/HearstCorp/rover/blob/develop/docs/img/rover.jpg)
 
-The Rover API is a service that provides resources for retreiving and managing various types of 
+The Rover API is a service that provides resources for retrieving and managing various types of 
 content data. 
 
 The API is based on [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)ful 
