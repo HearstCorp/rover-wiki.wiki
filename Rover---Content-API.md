@@ -1,4 +1,4 @@
-![Rover](img/rover.jpg)
+![Rover](https://github.com/HearstCorp/rover/blob/develop/docs/img/rover.jpg)
 
 The Rover API is a service that provides resources for retreiving and managing various types of 
 content data. 
