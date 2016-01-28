@@ -79,9 +79,6 @@ jmeter nodes | rps
 
 
 
-### pgbench test 4: 
-
-
 ## plan 2: Rover testing without caching
 
 Goal is to test the Rover infrastructure, and push to the limit. No fastly or other caching available.
