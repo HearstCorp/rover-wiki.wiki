@@ -63,7 +63,16 @@ select * from images limit 25; (101810 total) |	160126	| 23.981 |	2667.89 |	2668
   
 *answer* the table performance depends on row size of each table. 
 
-### pgbench test 3: readonly, on content
+### jmeter remote tests
+
+jmeter script: readonly-read.jmx
+
+# jmeter nodes | rps 
+-------------|--------
+2 | 1294.2
+2 | 1290.6
+3 | 1383.7
+
 
 
 ### pgbench test 4: 
