@@ -68,6 +68,7 @@ select * from images limit 25; (101810 total) |	160126	| 23.981 |	2667.89 |	2668
 jmeter script: readonly-read.jmx
 
 postgres hardware: db.m4.xlarge (4 cores, 16GB memory)
+
 jmeter nodes hardware: m4.large (2 cores, 8GB memory)
 
 jmeter nodes | rps 
