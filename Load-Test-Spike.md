@@ -67,7 +67,7 @@ select * from images limit 25; (101810 total) |	160126	| 23.981 |	2667.89 |	2668
 
 jmeter script: readonly-read.jmx
 
-# jmeter nodes | rps 
+jmeter nodes | rps 
 -------------|--------
 2 | 1294.2
 2 | 1290.6
