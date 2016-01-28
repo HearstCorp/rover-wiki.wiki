@@ -16,12 +16,12 @@ peak miss  |  1,270,021 / hour          | 892,679 / hour      |27,561 / min
 peak hit cos |  1,093,841 / hour        |  795,471 / hour     | 16,375 / min
 peak miss cos |  206,445 / hour         |  187,659 / hour     | 3,960 / min
 
-Seems the finer the unit, the higher the requests. That makes sense, cause the requests are not evenly distributed over time. Unfortunately, we don't have much holiday data (only 14 days data stored). Assume that the real traffic **doubled** before/around Christmas time, also assume that we have **50%** increase of visits in 2016. So the requests per min would peak at:
+Seems the finer the unit, the higher the requests. That makes sense, cause the requests are not evenly distributed over time. Unfortunately, we don't have much holiday data (only 14 days data stored). Assume that the real traffic **doubled** before/around Christmas time, so the requests per min would peak at:
 
  Req peak | for cosmo  | for all
 ----------| -----------|----------
-no cache  | 11880/m = 198/s      | 82683/m = 1378/s
-with cache| 61005/m = 1017/s       | 270960/m = 4516/s
+no cache  | 8000/m = 133/s      | 55000/m = 917/s
+all | 32000/m = 678/s       | 270960/m = 3010/s
  
 
 # Infrastructure Load Testing
