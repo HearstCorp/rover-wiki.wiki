@@ -45,6 +45,10 @@ checkpoint_completion_target | 0.9 |
 default_statistics_target | 100 |
 work_mem |  65536 | or {DBInstanceClassMemory/262144} ?
 maintainance_work_mem | {DBInstanceClassMemory/16384} | 10%
+logging_collector | on
+log_statements | all
+log_directory |
+
 
 ### pgbench test 1: readonly, select * from content order by created_at limit 25;
 
