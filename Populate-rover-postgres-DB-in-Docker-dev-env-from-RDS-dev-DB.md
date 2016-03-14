@@ -2,9 +2,12 @@ First get a DB dump:
 
     PGPASSWORD=<dev DB password> pg_dump -h dev-rover-db-primary.dev.mediaos.hearst.io -U mediaos mediaos | gzip > dev_dump.sql.gz
 
-then log into the container and delete its DB
+then log into the container
 
     docker exec -it rover-web bash
+
+and delete and recreate its DB
+
     export PGPASSWORD=password
     dropdb -h rover-postgres -U postgres postgres
     createdb -h rover-postgres -U postgres postgres
