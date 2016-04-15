@@ -1,5 +1,3 @@
-# Rover / Doorman API
-
 Rover is a service for managing content resources and related data. 
 
 Doorman provides resources for managing brand, user and site data.
