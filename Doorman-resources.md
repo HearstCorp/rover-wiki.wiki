@@ -192,7 +192,7 @@ title | String | Title | yes
 first_name | String | First name | yes
 middle_name | String | Middle name | no
 last_name | String | Last name | yes
-display_name | String | Name for display | yes
+**display_name** | String | Name for display | yes
 suffix | String | Name suffix | no
 job_title | String | Job title | no
 bio | String | Profile bio | no
@@ -200,6 +200,7 @@ public_email | String | Email address | yes
 facebook_username | String | Facebook username | no
 twitter_username | String | Twitter username | no
 instagram_username | String | Instagram username | no
+pinterest_username | String | Instagram username | no
 google_author_id | String | Google author id | no
 subhead | String | Profile subhead | no
 *photo* | String | Url to photo | no
