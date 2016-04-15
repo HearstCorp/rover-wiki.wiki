@@ -98,7 +98,7 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | no
 *updated_at* | Date | Last update timestamp | no
 **name** | String | Business Unit Name | yes
-
+metadata | Object | Metadata is a JSON object | no
 
 ## Locales
 
@@ -307,6 +307,7 @@ is_superuser | Boolean | Gives user superuser access | no
 last_login | Date | Last login date of user | no
 *photo* | String | Url to photo | no
 **person** | Object | [Person](doorman-resources.md#people) object | no
+metadata | Object | Metadata is a JSON object | no
 
 
 ## User Photo
