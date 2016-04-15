@@ -130,8 +130,6 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
 first_name | String | First name | yes
 last_name | String | Last name | yes
 default_profile | Integer | [Profile](doorman-resources.md#profiles) id | no
