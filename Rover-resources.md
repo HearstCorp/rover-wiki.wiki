@@ -532,7 +532,7 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| no
-**status** | Integer | See [Publication status](user-guide.md#publication-status) | yes
+status | Integer | See [Publication status](user-guide.md#publication-status) | yes
 **display_type** | Object/UUID | [Display type](rover-resources.md#display-types) id | no
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
