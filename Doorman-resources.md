@@ -229,8 +229,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | no
 **name** | String | Role name | yes
 metadata | Object | Metadata is a JSON object | no
-*sites* | Array | Array of [Sites](doorman-resources.md#sites) that are a part
-of this role | no
+*sites* | Array | Array of [Sites](doorman-resources.md#sites) that are a part of this role | no
 
 
 ## Sites
