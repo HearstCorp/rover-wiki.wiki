@@ -7,3 +7,9 @@ principles - It has resource-oriented endpoints with a predictable behavior, use
 verbs for each action, and uses HTTP response codes to indicate API errors. 
 
 Access to the API is over HTTPS only. All data is sent and received as JSON.
+
+* [[Development setup|Development environment setup]]
+* [[User guide|User guide]]
+* [[Rover resources|Rover resources]]
+* [[Doorman resources|Doorman resources]]
+* [[Authentication|Authentication]]
