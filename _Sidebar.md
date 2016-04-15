@@ -1,5 +1,7 @@
 [[Home|Home]]
 
+[[Development setup|Development environment setup]]
+
 [[User guide|User guide]]
 
 [[Rover resources|Rover resources]]
