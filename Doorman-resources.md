@@ -81,8 +81,7 @@ Name | Type | Description | Sortable
 **name** | String | Brand name | yes
 metadata | Object | Metadata is a JSON object | no
 **business_unit** | Object | [Business Unit](doorman-resources.md#business-units) object | yes
-**sites** | Array | Array of [Sites](doorman-resources.md#sites) that are
-members of this brand | no
+*sites* | Array | Array of [Sites](doorman-resources.md#sites) that are members of this brand | no
 
 
 ## Business Units
