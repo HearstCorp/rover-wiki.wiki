@@ -6,7 +6,7 @@ verbs for each action, and uses HTTP response codes to indicate API errors.
 Access to the API is over HTTPS only. All data is sent and received as JSON.
 
 ## Authentication
-*In progress*
+See [[Authentication|Authentication]]
 
 
 ## Versions
