@@ -104,17 +104,17 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| no
-**status** | Integer | See [Publication status](user-guide.md#publication-status) | yes
-**display_type** | Integer | [Display type](rover-resources.md#display-types) id | yes
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| no
+**status** | Integer | See [[Publication status|User guide#publication-status]] | yes
+**display_type** | Integer | [Display type](#display-types) id | yes
 **title** | String | Collection title | yes
 **slug** | String | Collection slug (unique with site) | yes
 body | String | Collection body | yes
 metadata | Object | Metadata is a JSON object | no
-*content* | Array |  Array of associated [Content](rover-resources.md#content) object ids | no
-ad_category | Object/UUID | [Ad category](rover-resources.md#ad-categories) | yes
-publish_from | Date | See [Dates](user-guide.md#dates) | yes
-publish_to | Date | See [Dates](user-guide.md#dates) | yes
+*content* | Array |  Array of associated [Content](#content) object ids | no
+ad_category | Object/UUID | [Ad category](#ad-categories) | yes
+publish_from | Date | See [[Dates|User guide#dates]] | yes
+publish_to | Date | See [[Dates|User guide#dates]] | yes
 
 
 ### Collection content
@@ -139,7 +139,7 @@ Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
 **type** | String | Media type - 'image', 'file', 'video' | yes
-**role** | Integer | Resource identifier for the purpose (role) - see [Media Roles](user-guide.md#media-roles) | no
+**role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
@@ -193,33 +193,33 @@ Name | Type | Description | Sortable
 *display_id* | Integer | Unique resource identifier | yes
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object | Site object - see [Doorman resources](doorman-resources.md#sites)| yes
-**status** | Integer | See [Publication status](user-guide.md#publication-status) | yes
-**content_type** | Object/UUID | [Content type](rover-resources.md#content-types) | no
-**display_type** | Object/UUID | [Display type](rover-resources.md#display-types) | no
+**site** | Object | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**status** | Integer | See [[Publication status|User guide#publication-status]] | yes
+**content_type** | Object/UUID | [Content type](#content-types) | no
+**display_type** | Object/UUID | [Display type](#display-types) | no
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
-**created_by** | Object/UUID | User object - see [Doorman resources](doorman-resources.md#users)| no
-last_updated_by | Object/UUID | User object - see [Doorman resources](doorman-resources.md#users)| no
+**created_by** | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
+last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
 dateline | String | Content date line, i.e. "MOUNTAIN VIEW, Calif. (sfgate.com)" | yes
 body | String | Content body | yes
 description | String | Content Description | no
 metadata | Object | Metadata is a JSON object | no
-publish_from | Date | See [Dates](user-guide.md#dates) | yes
-publish_to | Date | See [Dates](user-guide.md#dates) | yes
+publish_from | Date | See [[Dates|User Guide#dates]] | yes
+publish_to | Date | See [[Dates|User Guide#dates]] | yes
 display_date | Date | Used to display specific date in content | yes
 legacy_id | Integer | Legacy identifier | yes
-ad_category | Object/UUID | [Ad category](rover-resources.md#ad-categories) | yes
-sponsor | Object/UUID | [Sponsor](rover-resources.md#sponsors) | yes
-section | Object/UUID | [Section](rover-resources.md#sections) | yes
-subsection | Object/UUID | [Section](rover-resources.md#sections) | yes
-editorial_source | Object/UUID | [Source](rover-resources.md#sources) id | yes
-*authors* | Array | Array of associated Profile resources - - see [Doorman docs](http://docs.dev.mediaos.hearst.io/doorman/resources/) | no
+ad_category | Object/UUID | [Ad category](#ad-categories) | yes
+sponsor | Object/UUID | [Sponsor](#sponsors) | yes
+section | Object/UUID | [Section](#sections) | yes
+subsection | Object/UUID | [Section](#sections) | yes
+editorial_source | Object/UUID | [Source](#sources) id | yes
+*authors* | Array | Array of associated Profile resources - - see [[Doorman resources|Doorman resources#profiles]] | no
 *siblings* | Array | Array of associated Content siblings | no
-*categories* | Array |  Array of associated [Category](rover-resources.md#categories) resources - see [Content categories](rover-resources.md#content-categories) | no
-*collections* | Array | Array of associated [Collection](rover-resources.md#collections) resources - see [Content collections](rover-resources.md#content-collections) | no
-*media* | Array |  Array of associated ContentMedia resources - see [Content media](rover-resources.md#content-media) | no
-*tags* | Array | Array of associated [Tag](rover-resources.md#tags) resourcess - see [Content tags](rover-resources.md#content-tags) | no
+*categories* | Array |  Array of associated [Category](#categories) resources - see [Content categories](#content-categories) | no
+*collections* | Array | Array of associated [Collection](#collections) resources - see [Content collections](#content-collections) | no
+*media* | Array |  Array of associated ContentMedia resources - see [Content media](#content-media) | no
+*tags* | Array | Array of associated [Tag](#tags) resourcess - see [Content tags](#content-tags) | no
 
 
 ### Content authors
@@ -283,8 +283,8 @@ Name | Type | Description
 -----| ---- | -----------
 *id* | UUID | Unique resource identifier
 *created_at* | Date | Creation timestamp
-**content** | UUID |  Associated [Content](rover-resources.md#content) object
-**created_by** | Object/UUID | User object - see [Doorman resources](doorman-resources.md#users)
+**content** | UUID |  Associated [Content](#content) object
+**created_by** | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]
 **data** | String | Version data
 **data_type** | String | Version data type
 metadata | Object | Metadata is a JSON object | no
@@ -293,7 +293,7 @@ metadata | Object | Metadata is a JSON object | no
 ### Content rights
 
 The `/content` endpoint accepts the special `rights` and `site_has_rights` filter parameters
-[as described in the User Guide](http://docs.dev.mediaos.hearst.io/rover/user-guide/#metadata-filtering).
+[[as described in the User Guide|User Guide#metadata-filtering]].
 
 
 ### Content media
@@ -357,7 +357,7 @@ Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
 **type** | String | Media type - 'image', 'file', 'video' | yes
-**role** | Integer | Resource identifier for the purpose (role) - see [Media Roles](user-guide.md#media-roles) | no
+**role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
@@ -427,7 +427,7 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| yes
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
 **title** | String | Flag title | yes
 **enabled** | String | Boolean 0 or 1 | yes
 notes | String | Flag notes | yes
@@ -447,8 +447,8 @@ Name | Type | Description | Sortable
 *display_id* | Integer | Unique resource identifier | yes
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| yes
-**created_by** | Object/UUID | User object - see [Doorman resources](doorman-resources.md#users)| no
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**created_by** | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
 **filename** | String | File name | yes
 **path** | String | File path | yes
 **default_title** | String | Default title | yes
@@ -459,7 +459,7 @@ metadata | Object | Metadata is a JSON object | no
 ### Image rights
 
 The `/images` endpoint accepts the special `rights` and `site_has_rights` filter parameters
-[as described in the User Guide](http://docs.dev.mediaos.hearst.io/rover/user-guide/#metadata-filtering).
+[[as described in the User Guide|User Guide#metadata-filtering]]
 
 
 ## Locks
@@ -531,17 +531,17 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| no
-status | Integer | See [Publication status](user-guide.md#publication-status) | yes
-**display_type** | Object/UUID | [Display type](rover-resources.md#display-types) id | no
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| no
+status | Integer | See [[Publication status|User guide#publication-status]] | yes
+**display_type** | Object/UUID | [Display type](#display-types) id | no
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
 body | String | Section body | yes
 metadata | Object | Metadata is a JSON object  | no
-publish_from | Date | See [Dates](user-guide.md#dates) | yes
-publish_to | Date |  See [Dates](user-guide.md#dates) | yes
-*subsections* | Array |  Array of associated Section objects - see [Section subsections](rover-resources.md#section-subsections) | no
-ad_category | Object/UUID | [Ad category](rover-resources.md#ad-categories) | yes
+publish_from | Date | See [[Dates|User Guide#dates]] | yes
+publish_to | Date |  See [[Dates|User Guide#dates]] | yes
+*subsections* | Array |  Array of associated Section objects - see [Section subsections](#section-subsections) | no
+ad_category | Object/UUID | [Ad category](#ad-categories) | yes
 
 
 ### Section subsections
@@ -567,7 +567,7 @@ Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
 **type** | String | Media type - 'image', 'file', 'video' | yes
-**role** | Integer | Resource identifier for the purpose (role) - see [Media Roles](user-guide.md#media-roles) | no
+**role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
@@ -603,8 +603,8 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
-**source_type** | Integer | See [Source type](user-guide.md#source-type) | yes
-**site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| no
+**source_type** | Integer | See [[Source type|User Guide#source-type]] | yes
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| no
 
 
 ## Sponsors
@@ -632,7 +632,7 @@ tracking_pixel | String | Tracking pixel name | yes
 https://{domain}/v2/statuses
 ```
 
-Read-only listing of [Publication statuses](user-guide.md#publication-status)
+Read-only listing of [[Publication statuses|User guide#publication-status]]
 
 Properties
 
@@ -655,18 +655,18 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [Doorman resources](doorman-resources.md#sites)| yes
-**status** | Integer | See [Publication status](user-guide.md#publication-status) | yes
-**tag_type** | Object/UUID | [Tag type](rover-resources.md#tag-types) | yes
-**display_type** | Object/UUID | [Display type](rover-resources.md#display-types) | yes
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**status** | Integer | See [[Publication status|User guide#publication-status]] | yes
+**tag_type** | Object/UUID | [Tag type](#tag-types) | yes
+**display_type** | Object/UUID | [Display type](#display-types) | yes
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
 body | String | Tag body | yes
 metadata | Object | Metadata is a JSON object | no
-publish_from | Date | See [Dates](user-guide.md#dates) | yes
-publish_to | Date |  See [Dates](user-guide.md#dates) | yes
-*content* | Array |  Array of associated [Content](rover-resources.md#content) object UUIDs | no
-ad_category | Object/UUID | [Ad category](rover-resources.md#ad-categories) | yes
+publish_from | Date | See [[Dates|User Guide#dates]] | yes
+publish_to | Date |  See [[Dates|User Guide#dates]] | yes
+*content* | Array |  Array of associated [Content](#content) object UUIDs | no
+ad_category | Object/UUID | [Ad category](#ad-categories) | yes
 
 
 ### Tag content
@@ -687,7 +687,7 @@ Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
 **type** | String | Media type - 'image', 'file', 'video' | yes
-**role** | Integer | Resource identifier for the purpose (role) - see [Media Roles](user-guide.md#media-roles) | no
+**role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
@@ -825,7 +825,7 @@ display_id | String | Unique resource identifier | yes
 description | String | Description | yes
 credit | String | Credit | yes
 rights | Object | JSON object of arrays of entities that have access to a video | no
-**status** | Integer | See [Publication status](user-guide.md#publication-status) | no
+**status** | Integer | See [[Publication status|User Guide#publication-status]] | no
 original_aspect_ratio | String | Original aspect ratio | yes
 resolution | String | Resolution | yes
 filesize | Integer | Filesize | yes
@@ -844,11 +844,11 @@ published_at | Date | Published at timestamp | yes
 *deleted_at* | Date | Deleted at timestamp | yes
 *imported_at* | Date | Imported at timestamp | yes
 metadata | Object | Metadata is a JSON object | no
-content | Object/UUID | A related [Content](rover-resources.md#content) object | no
-source | UUID | Video source object - see [Video sources](rover-resources.md#video-sources) | no
-uploaded_by | Object/UUID | User object - see [Doorman resources](doorman-resources.md#users) | no
-last_updated_by | Object/UUID | User object - see [Doorman resources](doorman-resources.md#users) | no
-*media* | Array | Array of associated VideoMedia resources - see [Video media](rover-resources.md#video-media) | no
+content | Object/UUID | A related [Content](#content) object | no
+source | UUID | Video source object - see [Video sources](#video-sources) | no
+uploaded_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
+last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
+*media* | Array | Array of associated VideoMedia resources - see [Video media](#video-media) | no
 preview_image | String | The preview image's full URL | no
 associated_images | Array | List of associated image full URLs | no
 
@@ -908,7 +908,7 @@ Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
 **type** | String | Media type - 'image', 'file', 'video' | yes
-**role** | Integer | Resource identifier for the purpose (role) - see [Media Roles](user-guide.md#media-roles) | no
+**role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
@@ -916,7 +916,7 @@ order    | Integer | The order in which resources will be automatically sorted |
 ### Video rights
 
 The `/videos` endpoint accepts the special `rights` and `site_has_rights` filter parameters
-[as described in the User Guide](http://docs.dev.mediaos.hearst.io/rover/user-guide/#metadata-filtering).
+[[as described in the User Guide|User guide#metadata-filtering]].
 
 
 ### Video tags
@@ -947,8 +947,8 @@ Name | Type | Description | Sortable
 **video** | UUID | Parent video | no 
 **bitrate** | Integer | Bitrate | no 
 **filesize** | Integer | Filesize | no 
-*transcoding_type* | String | Derived from related [Video transcoding preset](rover-resources.md#video-transcoding-presets) title | no
-*resolution* | String | Derived from related [Video transcoding preset](rover-resources.md#video-transcoding-presets) width & height | no
+*transcoding_type* | String | Derived from related [Video transcoding preset](#video-transcoding-presets) title | no
+*resolution* | String | Derived from related [Video transcoding preset](#video-transcoding-presets) width & height | no
 *full_url* | String | Full URL path to video | no
 
 
