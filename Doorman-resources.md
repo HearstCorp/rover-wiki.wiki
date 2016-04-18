@@ -60,9 +60,9 @@ Name | Type | Description | Sortable
 *id* | UUID4 | Unique resource identifier | yes
 *created_at* | Date | Creation timestamp | no
 *updated_at* | Date | Last update timestamp | no
-**person** | Object | [Person](doorman-resources.md#people) object | yes
-**site** | Object | [Site](doorman-resources.md#sites) object | yes
-**profile** | Object | [Profile](doorman-resources.md#profiles) object | yes
+**person** | Object | [Person](#people) object | yes
+**site** | Object | [Site](#sites) object | yes
+**profile** | Object | [Profile](#profiles) object | yes
 
 
 ## Brands
@@ -80,8 +80,8 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | no
 **name** | String | Brand name | yes
 metadata | Object | Metadata is a JSON object | no
-**business_unit** | Object | [Business Unit](doorman-resources.md#business-units) object | yes
-*sites* | Array | Array of [Sites](doorman-resources.md#sites) that are members of this brand | no
+**business_unit** | Object | [Business Unit](#business-units) object | yes
+*sites* | Array | Array of [Sites](#sites) that are members of this brand | no
 
 
 ## Business Units
@@ -132,9 +132,9 @@ Name | Type | Description | Sortable
 *id* | UUID4 | Unique resource identifier | yes
 first_name | String | First name | yes
 last_name | String | Last name | yes
-default_profile | Integer | [Profile](doorman-resources.md#profiles) id | no
-user | Object | [User](doorman-resources.md#users) object | no
-*site_profiles* | Array | Array of associated [Profile](doorman-resources.md#profiles) ids - see [Authors](doorman-resources.md#authors)
+default_profile | Integer | [Profile](#profiles) id | no
+user | Object | [User](#users) object | no
+*site_profiles* | Array | Array of associated [Profile](#profiles) ids - see [Authors](#authors)
 
 
 ## Pool Types
@@ -167,8 +167,8 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | no
 *updated_at* | Date | Last update timestamp | no
 **name** | String | Pool name | yes
-**type** | Object | [Pool Type](doorman-resources.md#pool-types) object | yes
-**sites** | Array | Array of [Sites](doorman-resources.md#sites) that are part
+**type** | Object | [Pool Type](#pool-types) object | yes
+**sites** | Array | Array of [Sites](#sites) that are part
 of this pool | no
 metadata | Object | Metadata is a JSON object | no
 
@@ -229,7 +229,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | no
 **name** | String | Role name | yes
 metadata | Object | Metadata is a JSON object | no
-*sites* | Array | Array of [Sites](doorman-resources.md#sites) that are a part of this role | no
+*sites* | Array | Array of [Sites](#sites) that are a part of this role | no
 
 
 ## Sites
@@ -247,9 +247,9 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | no
 *updated_at* | Date | Last update timestamp | no
 metadata | Object | Metadata is a JSON object | no
-**brand** | Object | [Brand](doorman-resources.md#brands) object | yes
-**locale** | Object | [Locale](doorman-resources.md#locales) object | yes
-*pools* | Array | Array of [Pools](doorman-resources.md#pools) this site is a member of | no
+**brand** | Object | [Brand](#brands) object | yes
+**locale** | Object | [Locale](#locales) object | yes
+*pools* | Array | Array of [Pools](#pools) this site is a member of | no
 
 
 ## Site Pools
@@ -278,9 +278,9 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | no
 last_seen | Date | Last time seen on this site | no
 metadata | Object | Metadata is a JSON object | no
-**user** | Object | [User](doorman-resources.md#users) object | yes
-**site** | Integer | [Site](doorman-resources.md#sites) id | yes
-**role** | Integer | [Role](doorman-resources.md#roles) id | yes
+**user** | Object | [User](#users) object | yes
+**site** | Integer | [Site](#sites) id | yes
+**role** | Integer | [Role](#roles) id | yes
 
 
 ## Users
@@ -304,7 +304,7 @@ is_staff | Boolean | Gives user active to admin | no
 is_superuser | Boolean | Gives user superuser access | no
 last_login | Date | Last login date of user | no
 *photo* | String | Url to photo | no
-**person** | Object | [Person](doorman-resources.md#people) object | no
+**person** | Object | [Person](#people) object | no
 metadata | Object | Metadata is a JSON object | no
 
 
