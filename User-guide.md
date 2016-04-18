@@ -79,7 +79,7 @@ The response contains the following objects:
 Object | Description
 ------ | -----------
 **data** | the resource collection
-**links** | the links to previous and next page in the [pagination](user-guide.md#pagination)
+**links** | the links to previous and next page in the [pagination](#pagination)
 **meta** | response metadata, currently contains total resource count for the request
 
 
@@ -173,7 +173,7 @@ Id | Status
 **3** | Published
 **4** | Deleted
 
-The available statuses can be retrieved from the [Statuses](rover-resources.md#statuses) endpoint
+The available statuses can be retrieved from the [[Statuses|Rover resources#statuses]] endpoint
 
 
 ## Source type
