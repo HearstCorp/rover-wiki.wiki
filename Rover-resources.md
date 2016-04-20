@@ -851,11 +851,24 @@ last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman re
 *media* | Array | Array of associated VideoMedia resources - see [Video media](#video-media) | no
 *preview_image* | String | The preview image's full URL | no
 *associated_images* | Array | List of associated image full URLs | no
-*transcodings* | Array | List of transcoding objects | no
+transcodings | Array | List of transcoding objects | no
 
 
-Note: the `media` field is stripped from any video resources that are embedded as media objects. 
+**Note**: the `media` field is stripped from any video resources that are embedded as media objects. 
 This is to prevent circular references.
+
+**Note**: `transcodings` is populated by AWS Elastic Transcoder responses. The structure of the data differs as the transcoder job's status changes. It's possible that there will be additional fields not listed below.
+
+Name | Type | Description | Available in Status
+-----| ---- | ----------- | -------------------
+id | Integer | Sequential ID local to the transcoding job. Not specific to Rover. | Progressing, Complete
+key | String | S3 object key | Progressing, Complete
+preset_id | String | AWS Transcoder preset ID | Progressing, Complete
+status | String | AWS Transcoder job status | Progressing, Complete
+duration | Integer | Transcoded video duration in seconds | Complete
+width | Integer | Transcoded video width | Complete
+height | Integer | Transcoded video height | Complete
+filesize | Integer | Transcoded video filesize in bytes | Complete
 
 
 ### Video captions
