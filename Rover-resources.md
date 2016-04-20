@@ -849,8 +849,9 @@ source | UUID | Video source object - see [Video sources](#video-sources) | no
 uploaded_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
 last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
 *media* | Array | Array of associated VideoMedia resources - see [Video media](#video-media) | no
-preview_image | String | The preview image's full URL | no
-associated_images | Array | List of associated image full URLs | no
+*preview_image* | String | The preview image's full URL | no
+*associated_images* | Array | List of associated image full URLs | no
+*transcodings* | Array | List of transcoding objects | no
 
 
 Note: the `media` field is stripped from any video resources that are embedded as media objects. 
@@ -929,37 +930,6 @@ Has the same properties as Tag on GET methods but accepts only the tag id as par
 **id** for POST and DELETE operations - i.e. associating a tag resource with a video resource.
 
 
-### Video transcodings
-
-```http
-https://{domain}/v2/videos/{id}/transcodings
-```
-
-Name | Type | Description | Sortable
------| ---- | ----------- | --------
-*id* | UUID | Unique resource identifier | no
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
-*imported_at* | Date | Imported at timestamp | no
-**preset_id** | String | Preset ID | no
-**key** | String | Key | no
-**status** | String | Status | no
-**video** | UUID | Parent video | no 
-**bitrate** | Integer | Bitrate | no 
-**filesize** | Integer | Filesize | no 
-*transcoding_type* | String | Derived from related [Video transcoding preset](#video-transcoding-presets) title | no
-*resolution* | String | Derived from related [Video transcoding preset](#video-transcoding-presets) width & height | no
-*full_url* | String | Full URL path to video | no
-
-
-Video transcodings can only be listed in the context of their parent video.
-
-Deletion is supported by sending a DELETE request to
-```http
-https://{domain}/v2/videos/{id}/transcodings/{transcoding_id}
-```
-
-
 ## Video sources
 
 ```http
@@ -990,6 +960,5 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 **aws_id** | String | Amazon Elastic Transcoder ID | yes
 **title** | String | Title | yes
-**width** | Integer | Width | yes
-**height** | Integer | Height | yes
 **codec** | String | Codec | yes
+**bitrate** | Integer | Bitrate | yes
