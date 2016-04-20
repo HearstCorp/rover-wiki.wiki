@@ -870,6 +870,7 @@ duration | Integer | Transcoded video duration in seconds | Complete
 width | Integer | Transcoded video width | Complete
 height | Integer | Transcoded video height | Complete
 filesize | Integer | Transcoded video filesize in bytes | Complete
+frame_rate | Integer | Transcoded video frame rate | Complete
 
 
 ### Video captions
