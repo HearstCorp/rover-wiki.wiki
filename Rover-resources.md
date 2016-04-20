@@ -865,6 +865,7 @@ id | Integer | Sequential ID local to the transcoding job. Not specific to Rover
 key | String | S3 object key | Progressing, Complete
 preset_id | String | AWS Transcoder preset ID | Progressing, Complete
 status | String | AWS Transcoder job status | Progressing, Complete
+full_url | String | Full URL to transcoded video | Progressing, Complete
 duration | Integer | Transcoded video duration in seconds | Complete
 width | Integer | Transcoded video width | Complete
 height | Integer | Transcoded video height | Complete
