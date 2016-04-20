@@ -447,8 +447,8 @@ Name | Type | Description | Sortable
 *display_id* | Integer | Unique resource identifier | yes
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-*site* | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
-*created_by* | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
+site | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+created_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
 **filename** | String | File name | yes
 **path** | String | File path | yes
 **default_title** | String | Default title | yes
