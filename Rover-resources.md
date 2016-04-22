@@ -113,6 +113,7 @@ body | String | Collection body | yes
 metadata | Object | Metadata is a JSON object | no
 *content* | Array |  Array of associated [Content](#content) object ids | no
 ad_category | Object/UUID | [Ad category](#ad-categories) | yes
+parent | UUID | Parent category | no
 publish_from | Date | See [[Dates|User guide#dates]] | yes
 publish_to | Date | See [[Dates|User guide#dates]] | yes
 
@@ -176,7 +177,11 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
+**display_type** | Object/UUID | [Display type](#display-types) | yes
 metadata_schema | Object | A json-schema structure used to validate resources with content types | no
+metadata | Object | Metadata is a JSON object | no
+**slug** | String | Content Type slug | yes
+body | String | Content body | yes
 
 
 ## Content
@@ -355,14 +360,13 @@ POST operation properties
 
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
-**id** | UUID | Unique resource identifier for related image/file/video | no
-**type** | String | Media type - 'image', 'file', 'video' | yes
+**content** | UUID | Unique resource identifier for related content item | no
+image | UUID | Unique resource identifier for content item | no
+video | UUID | Unique resource identifier for content item | no
+file | UUID | Unique resource identifier for content item | no
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
-
-
-**NOTE**: The id parameter is required unless the type parameter is 'embed'
 
 
 DELETE operation
@@ -393,6 +397,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
 metadata_schema | Object | A json-schema structure used to validate resources with display types | no
+category | Object/UUID | [Category](#categories) | no
 
 
 ## Files
@@ -455,6 +460,7 @@ created_by | Object/UUID | User object - see [[Doorman resources|Doorman resourc
 width | Integer | Width | yes
 height | Integer | Height | yes
 metadata | Object | Metadata is a JSON object | no
+*display_id* | Integer | Unique resource identifier | no
 
 ### Image rights
 
@@ -621,6 +627,8 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
+**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+logo | Object/UUID | [Image](#Images) | yes
 brand | String | Sponsor brand | yes
 url | String | Sponsor URL | yes
 tracking_pixel | String | Tracking pixel name | yes
