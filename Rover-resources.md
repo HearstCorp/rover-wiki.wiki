@@ -113,6 +113,7 @@ body | String | Collection body | yes
 metadata | Object | Metadata is a JSON object | no
 *content* | Array |  Array of associated [Content](#content) object ids | no
 ad_category | Object/UUID | [Ad category](#ad-categories) | yes
+sponsor | Object/UUID | [Sponsor](#sponsors) | yes
 parent | UUID | Parent category | no
 publish_from | Date | See [[Dates|User guide#dates]] | yes
 publish_to | Date | See [[Dates|User guide#dates]] | yes
@@ -543,6 +544,7 @@ status | Integer | See [[Publication status|User guide#publication-status]] | ye
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
 body | String | Section body | yes
+sponsor | Object/UUID | [Sponsor](#sponsors) | yes
 metadata | Object | Metadata is a JSON object  | no
 publish_from | Date | See [[Dates|User Guide#dates]] | yes
 publish_to | Date |  See [[Dates|User Guide#dates]] | yes
@@ -669,6 +671,7 @@ Name | Type | Description | Sortable
 **display_type** | Object/UUID | [Display type](#display-types) | yes
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
+sponsor | Object/UUID | [Sponsor](#sponsors) | yes
 body | String | Tag body | yes
 metadata | Object | Metadata is a JSON object | no
 publish_from | Date | See [[Dates|User Guide#dates]] | yes
