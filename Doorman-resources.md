@@ -244,12 +244,13 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
+*created_at* | Date | Creation timestamp | yes
+*updated_at* | Date | Last update timestamp | yes
 metadata | Object | Metadata is a JSON object | no
 **brand** | Object | [Brand](#brands) object | yes
 **locale** | Object | [Locale](#locales) object | yes
-*pools* | Array | Array of [Pools](#pools) this site is a member of | no
+domain | String | Site domain | no
+image_sitename | String | Sitename image full URL | no
 
 
 ## Site Pools
@@ -294,9 +295,10 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
+*created_at* | Date | Creation timestamp | yes
+*updated_at* | Date | Last update timestamp | yes
 first_name | String | First name | yes
+middle_name | String | Middle name | no
 last_name | String | Last name | yes
 **email** | String | Unique email address | yes
 is_active | Boolean | Designates whether user can login | no
@@ -304,8 +306,14 @@ is_staff | Boolean | Gives user active to admin | no
 is_superuser | Boolean | Gives user superuser access | no
 last_login | Date | Last login date of user | no
 *photo* | String | Url to photo | no
-**person** | Object | [Person](#people) object | no
+**person** | Object/UUID | [Person](#people) object | yes
 metadata | Object | Metadata is a JSON object | no
+title | String | Title | no
+suffix | String | Suffix | no
+job_title | String | Suffix | yes
+*date_joined* | Date | Date joined timestamp | no
+legacy_id | Integer | Legacy identifier | no
+preferred_language | Object/UUID | Legacy identifier | yes
 
 
 ## User Photo
