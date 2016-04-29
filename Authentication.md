@@ -152,7 +152,7 @@ now = int(time.mktime(datetime.utcnow().timetuple()))
 sig = hashlib.sha256("%s%s%s" % (client_id, client_secret, now)).hexdigest()
 
 # '/v1/people?client_id=1h43tj2g872jj428gj2&sig=bfec0eee6fd6bb648a028fbec5ee18c3bd1f3015
-response = self.client.get('/v1/people', {'client_id': client_id, 'sig': sig})
+response = self.client.get('/v1/people', {'client_id': client_id, 'sig': sig, 'timestamp': now})
 ```
 
 Example header usage:
