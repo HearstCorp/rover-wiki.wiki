@@ -8,5 +8,4 @@
 
 [[Doorman resources|Doorman resources]]
 
-[[Authentication|Authentication]]
-    - [[Getting Started]|Getting Started With Authentication]]
+[[Authentication|Getting Started With Authentication]]
