@@ -1,3 +1,4 @@
+_Note: More information about authentication can be found [here](https://github.com/HearstCorp/rover/wiki/Authentication)_
 ## Requirements
 1. Admin Login User
 	- `./manage.py createsuperuser`
