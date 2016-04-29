@@ -5,8 +5,8 @@ _Note: More information about authentication can be found [here](https://github.
 2. RSA Key
 	- `./manage.py creatersakey`
 3. Client ID and Secret 
-	- Login to admin (ie rover.local/admin/)
-	- Create client in admin (ie rover.local/admin/oidc_provider/client/)
+	- Login to admin (ie `rover.local/admin/`)
+	- Create client in admin (ie `rover.local/admin/oidc_provider/client/`)
 
 ## API to API Communication
 _Note: This is turned off by default in Vagrant and Docker, to turn it on you must edit your rover/settings/{env}.py file and turn on the rest_framework auth section_
