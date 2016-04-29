@@ -12,33 +12,33 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
 
 1. Create signature using a sha256 hash of the client_id + client_secret + timestamp
 2. Pass the client_id, this signature, and the timestamp used to generate it in as headers to any call.
+3. These can all be generated for testing using bin/generate-sig.py --id <client_id> --secret <client_secret>
 
-`GET /v1/people HTTP/1.1
+```
+GET /v1/people HTTP/1.1
 Host: doorman.hearst.io
 Content-Type: application/json
 Authorization: Doorman-SHA256 Credential=1h43tj2g872jj428gj2
 Signature: bfec0eee6fd6bb648a028fbec5ee18c3bd1f3015
 Timestamp: 1441027325
-`
-
-3. These can all be generated for testing using bin/generate-sig.py --id <client_id> --secret <client_secret>
+```
 
 ## User Authentication (OpenID Connect)
 1. Retrieve Token from token endpoint
 
-```
-POST /openid/token HTTP/1.1
-Host: prod-rover.mediaos.hearst.io
-Content-Type: application/x-www-form-urlencoded
+    ```
+    POST /openid/token HTTP/1.1
+    Host: prod-rover.mediaos.hearst.io
+    Content-Type: application/x-www-form-urlencoded
 
-client_id=12345678
-&client_secret={client_secret}
-&timestamp=1441027325
-&email=email@address.com
-&password=password
-&grant_type=password
-&scope=openid user roles profiles 
-```
+    client_id=12345678
+    &client_secret={client_secret}
+    &timestamp=1441027325
+    &email=email@address.com
+    &password=password
+    &grant_type=password
+    &scope=openid user roles profiles 
+    ```
 
 2. Save this token locally as well as the refresh token
 3. Retrieve the users userinfo
