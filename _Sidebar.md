@@ -2,6 +2,8 @@
 
 [[Development setup|Development environment setup]]
 
+[[Feature Flags|Feature Flags]]
+
 [[User guide|User guide]]
 
 [[Rover resources|Rover resources]]
