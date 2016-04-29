@@ -14,14 +14,14 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
 2. Pass the client_id, this signature, and the timestamp used to generate it in as headers to any call.
 3. These can all be generated for testing using bin/generate-sig.py --id <client_id> --secret <client_secret>
 
-```
-GET /v1/people HTTP/1.1
-Host: doorman.hearst.io
-Content-Type: application/json
-Authorization: Doorman-SHA256 Credential=1h43tj2g872jj428gj2
-Signature: bfec0eee6fd6bb648a028fbec5ee18c3bd1f3015
-Timestamp: 1441027325
-```
+    ```
+    GET /v1/people HTTP/1.1
+    Host: doorman.hearst.io
+    Content-Type: application/json
+    Authorization: Doorman-SHA256 Credential=1h43tj2g872jj428gj2
+    Signature: bfec0eee6fd6bb648a028fbec5ee18c3bd1f3015
+    Timestamp: 1441027325
+    ```
 
 ## User Authentication (OpenID Connect)
 1. Retrieve Token from token endpoint
@@ -43,24 +43,23 @@ Timestamp: 1441027325
 2. Save this token locally as well as the refresh token
 3. Retrieve the users userinfo
 
-```
-POST /openid/userinfo/ HTTP/1.1
-Host: prod-rover.mediaos.hearst.io
-Authorization: Bearer [ACCESS_TOKEN]
-```
+    ```
+    POST /openid/userinfo/ HTTP/1.1
+    Host: prod-rover.mediaos.hearst.io
+    Authorization: Bearer [ACCESS_TOKEN]
+    ```
 4. If your token expires you can refresh it using the token endpoint again
 
-```
-POST /openid/token HTTP/1.1
-Host: prod-rover.mediaos.hearst.io
-Content-Type: application/x-www-form-urlencoded
-
-refresh_token=4/P7q7W91a-oMsCeLvIaQm6bTrgtp7
-&client_id=12345678
-&client_secret={client_secret}
-&grant_type=refresh_token
-```
-
+    ```
+    POST /openid/token HTTP/1.1
+    Host: prod-rover.mediaos.hearst.io
+    Content-Type: application/x-www-form-urlencoded
+    
+    refresh_token=4/P7q7W91a-oMsCeLvIaQm6bTrgtp7
+    &client_id=12345678
+    &client_secret={client_secret}
+    &grant_type=refresh_token
+    ```
 
 ## Troubleshooting
 1. I can't login to the edit ui
