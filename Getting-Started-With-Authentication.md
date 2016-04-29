@@ -1,8 +1,8 @@
 ## Requirements
 1. Admin Login User
-	- ./manage.py createsuperuser
+	- `./manage.py createsuperuser`
 2. RSA Key
-	- ./manage.py creatersakey
+	- `./manage.py creatersakey`
 3. Client ID and Secret 
 	- Login to admin (ie rover.local/admin/)
 	- Create client in admin (ie rover.local/admin/oidc_provider/client/)
@@ -12,7 +12,7 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
 
 1. Create signature using a sha256 hash of the client_id + client_secret + timestamp
 2. Pass the client_id, this signature, and the timestamp used to generate it in as headers to any call.
-3. These can all be generated for testing using bin/generate-sig.py --id <client_id> --secret <client_secret>
+3. These can all be generated for testing using `bin/generate-sig.py --id <client_id> --secret <client_secret>`
 
     ```
     GET /v1/people HTTP/1.1
