@@ -9,17 +9,17 @@
 
 ## API to API Communication
 _Note: This is turned off by default in Vagrant and Docker, to turn it on you must edit your rover/settings/{env}.py file and turn on the rest_framework auth section_
+
 1. Create signature using a sha256 hash of the client_id + client_secret + timestamp
 2. Pass the client_id, this signature, and the timestamp used to generate it in as headers to any call.
 
-```
-GET /v1/people HTTP/1.1
+`GET /v1/people HTTP/1.1
 Host: doorman.hearst.io
 Content-Type: application/json
 Authorization: Doorman-SHA256 Credential=1h43tj2g872jj428gj2
 Signature: bfec0eee6fd6bb648a028fbec5ee18c3bd1f3015
 Timestamp: 1441027325
-```
+`
 3. These can all be generated for testing using bin/generate-sig.py --id <client_id> --secret <client_secret>
 
 ## User Authentication (OpenID Connect)
