@@ -20,6 +20,7 @@ Authorization: Doorman-SHA256 Credential=1h43tj2g872jj428gj2
 Signature: bfec0eee6fd6bb648a028fbec5ee18c3bd1f3015
 Timestamp: 1441027325
 `
+
 3. These can all be generated for testing using bin/generate-sig.py --id <client_id> --secret <client_secret>
 
 ## User Authentication (OpenID Connect)
