@@ -38,6 +38,10 @@
 
 You should now be able to access rover at [http://rover.docker/](http://rover.docker/)
 
+### Customizing your containers
+
+You can add a [local `docker-compose.override.yml` file](https://docs.docker.com/compose/extends/) at the root of your repo to export ports or rename containers as needed. 
+
 ### Useful commands
 
 * Shell access
