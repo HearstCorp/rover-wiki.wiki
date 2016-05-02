@@ -2,7 +2,7 @@
 
 ## Prerequisites
 - Homebrew (http://brew.sh)
-- VirtualBox v5.x (https://www.virtualbox.org/wiki/Downloads)
+- VirtualBox v5.0.16 (4.x will not work) (https://www.virtualbox.org/wiki/Downloads)
 - A quay.io account and access to the Hearst org (ask a DevOps engineer for access)
 
 ## Quick Start
