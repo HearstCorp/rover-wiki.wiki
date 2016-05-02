@@ -7,7 +7,7 @@
 
 ## Quick Start
 
-1. Install the docker tools (or run brew update/brew upgrade if already installed)
+1. Install the docker tools (or run brew update/brew upgrade/dinghy upgrade if already installed)
 
         brew install docker docker-machine docker-compose
 
