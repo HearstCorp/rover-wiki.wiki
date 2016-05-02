@@ -30,9 +30,6 @@
     
             docker login quay.io
 
-    This will speed up your development environment provisioning time.  Instead of having to build
-    each service, it will be able to pull already built images.
-
 6. Get latest docker images:
 
         docker-compose pull --ignore-pull-failures
