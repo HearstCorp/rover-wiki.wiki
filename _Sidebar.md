@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-[[Development setup|Development environment setup]]
+[[Development setup|Local development environment]]
 
 [[Feature Flags|Feature Flags]]
 
