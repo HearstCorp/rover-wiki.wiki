@@ -1,5 +1,3 @@
-### Local development environment (OS X)
-
 ## Prerequisites
 - Homebrew (http://brew.sh)
 - VirtualBox v5.0.16 (4.x will not work) (https://www.virtualbox.org/wiki/Downloads)
