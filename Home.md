@@ -9,7 +9,7 @@ verbs for each action, and uses HTTP response codes to indicate API errors.
 Access to the API is over HTTPS only. All data is sent and received as JSON.
 
 ## Docs
-* [[Development setup|Development environment setup]]
+* [[Development setup|Local development environment]]
 * [[User guide|User guide]]
 * [[Rover resources|Rover resources]]
 * [[Doorman resources|Doorman resources]]
