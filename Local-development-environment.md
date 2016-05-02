@@ -7,12 +7,12 @@
 
 ## Quick Start
 
-1. Install the docker tools (or run brew update/brew upgrade/dinghy upgrade if already installed)
+1. Install the docker tools (or run brew update/brew upgrade if already installed)
 
         brew install docker docker-machine docker-compose
 
 
-2. Install Dinghy (or run brew update/brew upgrade if already installed)
+2. Install Dinghy (or run brew update/brew upgrade/dinghy upgrade if already installed)
         
         brew tap codekitchen/dinghy
         brew install dinghy
