@@ -1,0 +1,83 @@
+### Local development environment (OS X)
+
+## Prerequisites
+- Homebrew (http://brew.sh)
+- VirtualBox v5.x (https://www.virtualbox.org/wiki/Downloads)
+- A quay.io account and access to the Hearst org (ask a DevOps engineer for access)
+
+## Quick Start
+
+1. Install the docker tools (or run brew update/brew upgrade if already installed)
+
+        brew install docker docker-machine docker-compose
+
+
+2. Install Dinghy (or run brew update/brew upgrade if already installed)
+        
+        brew tap codekitchen/dinghy
+        brew install dinghy
+        dinghy create --provider virtualbox
+
+4. Export docker env vars
+
+        $(dinghy shellinit)
+
+5. Login to quay.io
+
+    1. Generate an encrypted password by logging in at https://quay.io, clicking your username in the top right corner, selecting account settings and finally clicking the "Generate Encrypted Password" button.
+
+    2. Login with docker - supply the encrypted password you generated in the previous step when prompted
+    
+            docker login quay.io
+
+    This will speed up your development environment provisioning time.  Instead of having to build
+    each service, it will be able to pull already built images.
+
+6. Get latest docker images:
+
+        docker-compose pull --ignore-pull-failures
+
+7. Start the docker services
+
+        docker-compose up -d
+
+You should now be able to access rover at [http://rover.docker/](http://rover.docker/)
+
+### Useful commands
+
+* Shell access
+
+        docker exec -it rover-only sh
+
+### Troubleshooting
+Some basic commands for troubleshooting
+
+* Are all dinghy services running?
+
+        dinghy status
+
+* Are all containers running?
+
+        docker ps
+
+* Is there any information in the logs?
+
+        docker-compose logs
+
+* Do you have the latest versions of the images? (Be aware that this might overwrite your postgres container)
+
+        docker-compose pull
+
+### Initial brand data
+
+These can be imported using:
+
+```
+./manage.py loaddata brands
+```
+
+### Resetting the database
+
+There may be times where you want to reset the database to a clean slate (i.e. remove all data). A django command is available for this: https://docs.djangoproject.com/en/1.9/ref/django-admin/#flush
+
+    ./manage.py flush
