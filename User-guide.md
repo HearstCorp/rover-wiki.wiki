@@ -176,6 +176,22 @@ Id | Status
 The available statuses can be retrieved from the [[Statuses|Rover resources#statuses]] endpoint
 
 
+## Rights
+Some resources have a `rights` JSON attribute which indicates which sites those resources can be used on. This can be as simple as
+
+    { sites: [<UUID>] }
+
+for a resource that is allowed only on one site, or can easily include many sites by listing their parent brands or units, or pools that they are in, by combining any :
+
+    {
+        sites: [<UUID>, <UUID>, <UUID>],
+        brands: [<UUID>, <UUID>, <UUID>],
+        business_units: [<UUID>, <UUID>, <UUID>],
+        pools: [<UUID>, <UUID>, <UUID>]
+    }
+
+If the `rights` attribute is `NULL` or `{}` then the resource can be used on any site.
+
 ## Source type
 Source resources can have the following types:
 
