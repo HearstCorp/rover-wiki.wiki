@@ -181,7 +181,7 @@ Some resources have a `rights` JSON attribute which indicates which sites those 
 
     { sites: [<UUID>] }
 
-for a resource that is allowed only on one site, or can easily include many sites by listing their parent brands or units, or pools that they are in, by combining any :
+for a resource that is allowed only on one site, or can easily include many sites by listing their parent brands or units, or pools that they are in, by combining any of these properties:
 
     {
         sites: [<UUID>, <UUID>, <UUID>],
