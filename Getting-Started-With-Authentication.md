@@ -25,7 +25,7 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
     ```
 
 ## User Authentication (OpenID Connect)
-1. Retrieve Token from token endpoint by passing in POST data
+1. Retrieve access_token from the token endpoint by passing in POST data
 
     ```
     POST /openid/token HTTP/1.1
@@ -41,7 +41,7 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
     &scope=openid user roles profiles 
     ```
 
-2. Save this token locally as well as the refresh token
+2. Save this access_token locally as well as the refresh_token
 3. Retrieve the users userinfo by sending the token in an Authorization header
 
     ```
