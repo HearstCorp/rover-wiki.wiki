@@ -196,7 +196,7 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID | Unique resource identifier | no
-*display_id* | Integer | Unique resource identifier | yes
+*display_id* | Integer | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **site** | Object | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
@@ -450,7 +450,7 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID | Unique resource identifier | no
-*display_id* | Integer | Unique resource identifier | yes
+*display_id* | Integer | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 site | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
@@ -461,7 +461,6 @@ created_by | Object/UUID | User object - see [[Doorman resources|Doorman resourc
 width | Integer | Width | yes
 height | Integer | Height | yes
 metadata | Object | Metadata is a JSON object | no
-*display_id* | Integer | Unique resource identifier | no
 
 ### Image rights
 
@@ -965,7 +964,7 @@ https://{domain}/v2/videosources
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID | Unique resource identifier | no
-*display_id* | Integer | Unique resource identifier | yes
+*display_id* | Integer | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **title** | String |Title | yes
