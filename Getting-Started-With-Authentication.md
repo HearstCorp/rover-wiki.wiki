@@ -25,7 +25,7 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
     ```
 
 ## User Authentication (OpenID Connect)
-1. Retrieve Token from token endpoint
+1. Retrieve Token from token endpoint by passing in POST data
 
     ```
     POST /openid/token HTTP/1.1
@@ -42,12 +42,12 @@ _Note: This is turned off by default in Vagrant and Docker, to turn it on you mu
     ```
 
 2. Save this token locally as well as the refresh token
-3. Retrieve the users userinfo
+3. Retrieve the users userinfo by sending the token in an Authorization header
 
     ```
     POST /openid/userinfo/ HTTP/1.1
     Host: prod-rover.mediaos.hearst.io
-    Authorization: Bearer [ACCESS_TOKEN]
+    Authorization: Bearer ACCESS_TOKEN
     ```
 4. If your token expires you can refresh it using the token endpoint again
 
