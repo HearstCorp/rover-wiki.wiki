@@ -254,7 +254,7 @@ Has the same properties as Category on GET methods but accepts only the category
 https://{domain}/v2/content/{id}/collections
 ```
 
-Has the same properties as Collection on GET methods, and an additional `order` property. The collection id as parameter **id** and **order** are accepted for POST, PUT and PATCH operations. The collection id as parameter **id** is accepted for DELETE operations.
+Has the same properties as Collection on GET methods, and an additional `primary` boolean property. The collection id as parameter **id** and **primary** are accepted for POST, PUT and PATCH operations. The collection id as parameter **id** is accepted for DELETE operations.
 
 
 ### Content siblings
