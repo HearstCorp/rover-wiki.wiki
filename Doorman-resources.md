@@ -270,6 +270,7 @@ Name | Type | Description | Sortable
 metadata | Object | Metadata is a JSON object | no
 **brand** | Object | [Brand](#brands) object | yes
 **locale** | Object | [Locale](#locales) object | yes
+**site_prefix**| String | Human-readable name identifier for site | no
 domain | String | Site domain | no
 image_sitename | String | Sitename image full URL | no
 
