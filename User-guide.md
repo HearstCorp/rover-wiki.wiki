@@ -230,9 +230,10 @@ Id | Role
 **4** | Body Image
 **5** | Marquee
 **6** | Sponsored Marquee
-**7** | Video Preview Image
+**7** | Video Default Preview Image
 **8** | Video Associated Image
 **9** | Video Associated Video
+**10** | Video Custom Preview Image
 
 All media roles will automatically default to 'slide'
 
