@@ -75,6 +75,20 @@ These can be imported using:
 ./manage.py loaddata brands
 ```
 
+### Importing data from another Rover instance
+
+Rather than loading the brands fixtures, you can replace your DB with a copy of the Rover dev DB:
+
+    # export ROVER_DB_HOST=<Rover dev DB host> PGPASSWORD=<Rover dev DB password>
+    $ pg_dump -h $ROVER_DB_HOST -O -U mediaos mediaos | gzip > dev_dump.sql.gz
+    $ docker exec -it rover-postgres bash
+    # export PGPASSWORD=password
+    # dropdb -U postgres postgres
+    # createdb -U postgres postgres
+    # zcat dev_dump.sql.gz | psql postgres postgres
+
+You'll get some errors because the DB user in Docker isn't called `mediaos`; ignore them.
+
 ### Resetting the database
 
 There may be times where you want to reset the database to a clean slate (i.e. remove all data). A django command is available for this: https://docs.djangoproject.com/en/1.9/ref/django-admin/#flush
