@@ -273,7 +273,8 @@ metadata | Object | Metadata is a JSON object | no
 **site_prefix**| String | Human-readable name identifier for site | no
 domain | String | Site domain | no
 image_sitename | String | Sitename image full URL | no
-
+ad_tag | String | URL with parameters/values | no
+ad_type | Integer | Tag type (1 - VAST, 2 - IMA) | no
 
 ## Site Pools
 ```http
