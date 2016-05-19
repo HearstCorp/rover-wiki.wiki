@@ -111,7 +111,6 @@ Name | Type | Description | Sortable
 **slug** | String | Collection slug (unique with site) | yes
 body | String | Collection body | yes
 metadata | Object | Metadata is a JSON object | no
-*content* | Array |  Array of associated [Content](#content) object ids | no
 ad_category | Object/UUID | [Ad category](#ad-categories) | yes
 sponsor | Object/UUID | [Sponsor](#sponsors) | yes
 parent | UUID | Parent category | no
