@@ -674,7 +674,6 @@ body | String | Tag body | yes
 metadata | Object | Metadata is a JSON object | no
 publish_from | Date | See [[Dates|User Guide#dates]] | yes
 publish_to | Date |  See [[Dates|User Guide#dates]] | yes
-*content* | Array |  Array of associated [Content](#content) object UUIDs | no
 ad_category | Object/UUID | [Ad category](#ad-categories) | yes
 
 
