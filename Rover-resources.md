@@ -849,7 +849,7 @@ is_disabled | Boolean | Is video disabled? | yes
 publish_from | Date | Publish from timestamp | yes
 publish_to | Date | Publish to timestamp | yes
 published_at | Date | Published at timestamp | yes
-display_date | Date | Display date timestamp | yes
+display_date | Date | Timestamp when the video was originally uploaded or imported | yes
 *deleted_at* | Date | Deleted at timestamp | yes
 *imported_at* | Date | Imported at timestamp | yes
 metadata | Object | Metadata is a JSON object | no
