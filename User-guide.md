@@ -167,7 +167,7 @@ All dates are formatted according to [ISO 8601](https://en.wikipedia.org/wiki/IS
 Some resources have a status field that denotes their state in the publication workflow:
 
 Id | Status
--- | ------
+-------- | --------
 **1** | Draft
 **2** | Scheduled
 **3** | Published
@@ -195,10 +195,12 @@ If the `rights` attribute is `NULL` or `{}` then the resource can be used on any
 ## Source type
 Source resources can have the following types:
 
-Id | Type
--- | ------
+Id | Type 
+--------- | -----------
 **1** | Generic
 **2** | Image
+**3** | Editorial
+**4** | Site
 
 
 ## Pagination
