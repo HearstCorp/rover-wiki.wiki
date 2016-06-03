@@ -56,6 +56,12 @@ You can add a [local `docker-compose.override.yml` file](https://docs.docker.com
 
         docker exec -it rover-only sh
 
+* SMTP server for testing
+
+    Log in to shell as shown in command above and run the following to get smtp output in stdout
+ 
+        python -m smtpd -n -c DebuggingServer localhost:25
+
 * Delete all docker containers that are not running
 
         docker rm -v $(docker ps -a -q -f "status=exited")
