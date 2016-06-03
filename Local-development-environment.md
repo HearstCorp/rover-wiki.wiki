@@ -56,6 +56,18 @@ You can add a [local `docker-compose.override.yml` file](https://docs.docker.com
 
         docker exec -it rover-only sh
 
+* Delete all docker containers that are not running
+
+        docker rm -v $(docker ps -a -q -f "status=exited")
+
+* Delete all orphaned docker images
+
+        docker rmi $(docker images -a -q -f "dangling=true")
+
+* Delete all orphaned docker volumes
+
+        docker volume rm $(docker volume ls -q -f "dangling=true")
+
 ### Troubleshooting
 Some basic commands for troubleshooting
 
