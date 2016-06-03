@@ -68,6 +68,10 @@ You can add a [local `docker-compose.override.yml` file](https://docs.docker.com
 
         docker volume rm $(docker volume ls -q -f "dangling=true")
 
+* Nuke the entire docker universe (will have to rebuild/re-pull and re-run all containers and reload all data)
+
+        docker rm -f -v $(docker ps -a -q) && docker rmi -f $(docker images -q) && docker volume rm $(docker volume ls -q)
+
 ### Troubleshooting
 Some basic commands for troubleshooting
 
