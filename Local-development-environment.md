@@ -42,8 +42,16 @@ You should now be able to access rover at [http://rover.docker/](http://rover.do
 
 You can add a [local `docker-compose.override.yml` file](https://docs.docker.com/compose/extends/) at the root of your repo to export ports or rename containers as needed. 
 
-### Useful commands
+### Running unit tests
 
+    # running the entire suite
+    docker-compose run --rm rover-test python manage.py test
+    # running specific module
+    docker-compose run --rm rover-test python manage.py test content.tests.test_api
+    # running specific tests
+    docker-compose run --rm rover-test python manage.py test content.tests.test_api:ContentTests.test_create_adcategory
+
+### Useful commands
 * Shell access
 
         docker exec -it rover-only sh
