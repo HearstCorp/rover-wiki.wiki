@@ -3,7 +3,7 @@
 - `True`  - Any unknown parameters passed on the query string will throw errors
 - `False` - The API will silently ignore them.
 
-**FEATURE_ALLOW_NEW_SITES_ON**
+**FEATURE_EDITABLE_BRANDS_ON**
 
 - `True` - The api will allow you to create new Business Units, Brands, and Sites
 - `False` - You will get an error disallowing POSTs to those endpoints (PATCH/PUT is still supported on them)
