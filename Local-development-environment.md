@@ -97,6 +97,11 @@ Some basic commands for troubleshooting
 
         docker-compose pull
 
+* Has a new pip dependency been added, and `docker-compose up` fails?
+
+        docker-compose pull
+        docker-compose up
+
 ### Initial brand data
 
 These can be imported using:
