@@ -229,7 +229,7 @@ Id | Role
 **1** | Slide
 **2** | Social
 **3** | Lead
-**4** | Body Image
+**4** | Body
 **5** | Marquee
 **6** | Sponsored Marquee
 **7** | Video Default Preview Image
