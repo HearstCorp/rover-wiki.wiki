@@ -102,6 +102,10 @@ Some basic commands for troubleshooting
         docker-compose pull
         docker-compose up
 
+* Are you unable to run tests via `docker-compose run --rm rover-test python manage.py test`? 
+
+        docker-compose build --no-cache rover-test
+
 ### Initial brand data
 
 These can be imported using:
