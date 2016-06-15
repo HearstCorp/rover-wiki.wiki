@@ -318,8 +318,6 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | yes
-*updated_at* | Date | Last update timestamp | yes
 first_name | String | First name | yes
 middle_name | String | Middle name | no
 last_name | String | Last name | yes
@@ -337,7 +335,7 @@ job_title | String | Suffix | yes
 *date_joined* | Date | Date joined timestamp | no
 legacy_id | Integer | Legacy identifier | no
 preferred_language | Object/UUID | Legacy identifier | yes
-
+**roles** | Array | Array of [Roles](#roles) the user has | yes
 
 ## User Photo
 
