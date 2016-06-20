@@ -51,6 +51,16 @@ You can add a [local `docker-compose.override.yml` file](https://docs.docker.com
     # running specific tests
     docker-compose run --rm rover-test python manage.py test content.tests.test_api:ContentTests.test_create_adcategory
 
+### Settings
+
+When using Docker for local development, settings will use the _docker.py_ settings, and NOT _dev.py_
+
+### Authentication
+
+To enable full authentication for local development, set the ENV variable (case matters):
+
+    ROVER_AUTHENTICATION=True
+
 ### Useful commands
 * Shell access
 
