@@ -351,6 +351,16 @@ Sel | Description
 
 ###Examples
 
+Return items with the id field only in a list view
+```http
+fields=*.id
+```
+
+Return items with the id field only in a detail view (notice the omission of *.)
+```http
+fields=id
+```
+
 Return all items with all fields except the body field
 ```http
 fields=*.-body
@@ -382,3 +392,4 @@ and third tag (0 based index)
 ```http
 fields=*.body,tags.[0,1,2].[slug]
 ```
+
