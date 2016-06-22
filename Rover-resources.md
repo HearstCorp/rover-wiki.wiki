@@ -840,7 +840,9 @@ filesize | Integer | Filesize | yes
 duration | Integer | Duration | yes
 source_video_url | String | Source video URL | yes
 *is_complete* | Boolean | Transcoding completed status | yes
+transcoding_job_id | String | Transcoding job ID | yes
 transcoding_status | String | Transcoding status | yes
+transcoding__in_progress_status | String | Transcoding in progress status | yes
 ads_disabled | Boolean | Are ads disabled? | yes
 vtt_captions_enabled | Boolean | Are VTT captions enabled? | yes
 imported_url | String | Imported URL | yes
@@ -861,6 +863,7 @@ last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman re
 *preview_image* | String | The preview image's full URL | no
 *associated_images* | Array | List of associated image full URLs | no
 transcodings | Array | List of transcoding objects | no
+transcodings_in_progress | Array | List of transcoding objects in progress | no
 
 
 **Note**: the `media` field is stripped from any video resources that are embedded as media objects. 
