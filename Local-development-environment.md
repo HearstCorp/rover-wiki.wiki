@@ -118,7 +118,11 @@ Some basic commands for troubleshooting
 
 ### Fun with the REPL
 
-Quick REPL access is available via: `docker exec -it rover-only-test python manage.py shell`. However, the `ipython` history isn't saved by default. You can work around this by telling `rover-test` to be a long-lived container, and by mapping its `ipython` dir to your host machine. 
+Quick REPL access is available via: 
+
+`docker exec -it rover-only-test python manage.py shell`
+
+However, the `ipython` history isn't saved by default. You can work around this by making `rover-test` a long-lived container, and by mapping its `ipython` dir to your host machine. 
 
 Add the following to your `docker-compose.override.yml`:
 ````
