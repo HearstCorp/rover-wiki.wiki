@@ -116,6 +116,21 @@ Some basic commands for troubleshooting
 
         docker-compose build --no-cache rover-test
 
+### Fun with the REPL
+
+Quick REPL access is available via: `docker exec -it rover-only-test python manage.py shell`. However, the `ipython` history isn't saved by default. You can work around this by telling `rover-test` to be a long-lived container, and by mapping its `ipython` dir to your host machine. 
+
+Add the following to your `docker-compose.override.yml`:
+````
+  rover-test:
+    volumes:
+      - /Users/your_user_name/.docker.ipython:/root/.ipython
+    command: tail -f /dev/null
+````
+
+Your `ipython` history should now persist even after you kill the `rover-test` containers and rebuild them.
+
+
 ### Initial brand data
 
 These can be imported using:
