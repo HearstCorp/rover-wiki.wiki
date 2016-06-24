@@ -124,7 +124,7 @@ Add the following to your `docker-compose.override.yml`:
 ````
   rover-test:
     volumes:
-      - /Users/your_user_name/.docker.ipython:/root/.ipython
+      - /Users/${USER}/.docker.ipython:/root/.ipython
     command: tail -f /dev/null
 ````
 
