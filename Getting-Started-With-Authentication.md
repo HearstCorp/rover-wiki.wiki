@@ -9,8 +9,6 @@ _Note: More information about authentication can be found [here](https://github.
 	- Create client in admin (ie `rover.local/admin/oidc_provider/client/`)
 
 ## API to API Communication
-_Note: This is turned off by default in Vagrant and Docker, to turn it on you must edit your rover/settings/{env}.py file and turn on the rest_framework auth section_
-
 1. Create signature using a sha256 hash of the client_id + client_secret + timestamp
 2. Pass the client_id, this signature, and the timestamp used to generate it in as headers to any call.
 3. These can all be generated for testing using `bin/generate-sig.py --id <client_id> --secret <client_secret>`
