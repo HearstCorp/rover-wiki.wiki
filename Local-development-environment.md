@@ -1,26 +1,11 @@
 ## Prerequisites
-- Homebrew (http://brew.sh)
-- VirtualBox v5.0.16 (4.x will not work) (https://www.virtualbox.org/wiki/Downloads)
 - A quay.io account and access to the Hearst org (ask a DevOps engineer for access)
 
 ## Quick Start
 
-1. Install the docker tools (or run brew update/brew upgrade if already installed)
+1. Install Docker for Mac from https://www.docker.com/products/docker#/mac
 
-        brew install docker docker-machine docker-compose
-
-
-2. Install Dinghy (or run brew update/brew upgrade/dinghy upgrade if already installed)
-        
-        brew tap codekitchen/dinghy
-        brew install dinghy
-        dinghy create --provider virtualbox
-
-4. Export docker env vars
-
-        $(dinghy shellinit)
-
-5. Login to quay.io
+2. Login to quay.io
 
     1. Generate an encrypted password by logging in at https://quay.io, clicking your username in the top right corner, selecting account settings and finally clicking the "Generate Encrypted Password" button.
 
@@ -28,13 +13,26 @@
     
             docker login quay.io
 
-6. Get latest docker images:
-
-        docker-compose pull --ignore-pull-failures
-
-7. Start the docker services
+3. Start the docker services
 
         docker-compose up -d
+
+4. Setup the dinghy http proxy:
+
+    Add the following lines to the file /etc/resolver/docker (creating the /etc/resolver dir if it doesn't exist)
+
+        nameserver 127.0.0.1
+        port 19322    
+
+    Install and start the dinghy http proxy container
+
+        docker run -d --restart=always -v /var/run/docker.sock:/tmp/docker.sock:ro -p 80:80 -p 443:443 -p 19322:19322/udp -e DNS_IP=127.0.0.1 -e CONTAINER_NAME=http-proxy --name http-proxy codekitchen/dinghy-http-proxy
+
+    You will now have a container called http-proxy that you can start and stop with 
+        
+        docker start/stop http-proxy
+    
+    
 
 You should now be able to access rover at [http://rover.docker/](http://rover.docker/)
 
