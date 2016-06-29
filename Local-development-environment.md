@@ -49,6 +49,8 @@ You can add a [local `docker-compose.override.yml` file](https://docs.docker.com
     # running specific tests
     docker-compose run --rm rover-test python manage.py test content.tests.test_api:ContentTests.test_create_adcategory
 
+You can pass the `--keepdb` flag when running tests to reuse the test DB and avoid having to wait for migrations to run. However, be sure to run the test suite *without* this flag when you're done to clean up the test DB (unless for some reason your tests clean up after themselves or don't care about existing data.)
+
 ### Settings
 
 When using Docker for local development, settings will use the _docker.py_ settings, and NOT _dev.py_
