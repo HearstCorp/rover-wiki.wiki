@@ -240,6 +240,15 @@ Id | Role
 All media roles will automatically default to 'slide'
 
 
+## Video Types
+
+Id | Type
+----- | ----
+**1** | Asset
+**2** | Live Stream
+
+Video type will automatically default to 'Asset'
+
 ## Sorting
 Resource collection results can be sorted via a `sort` paramater. Sorting is ascending by default.
 To sort descendingly, prefix the field with a `-` (hyphen).
