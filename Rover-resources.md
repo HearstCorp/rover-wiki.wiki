@@ -820,6 +820,7 @@ Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
+*type* | Integer | See [[Publication status|User Guide#video-types]] | no
 *updated_at* | Date | Last update timestamp | yes
 *editorial_themes* | Array | Array of editorial theme categories | no
 *brand_tags* | Array | Array of brand tags | no
