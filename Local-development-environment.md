@@ -3,7 +3,7 @@
 
 ## Quick Start
 
-1. Install Docker for Mac from https://www.docker.com/products/docker#/mac
+1. Install Docker for Mac from https://www.docker.com/products/docker#/mac. Don't use `brew` as that results in many misconfigurations. 
 
 2. Login to quay.io
 
