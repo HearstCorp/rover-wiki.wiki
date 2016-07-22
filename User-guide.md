@@ -360,24 +360,24 @@ Sel | Description
 
 ###Examples
 
-Return items with the id field only in a list view
+Return items with the id property only in a list view
 ```http
 fields=*.id
 ```
 
-Return items with the id field only in a detail view (notice the omission of *.)
+Return items with the id property only in a detail view (notice the omission of *.)
 ```http
 fields=id
 ```
 
-Return all items with all fields except the body field
+Return all items with all properties except the body property
 ```http
 fields=*.-body
 ```
 
-Return all items with all fields except the field called '-body'
+Return all items with all properties, but within the site property object exclude the metadata property
 ```http
-fields=*.--body
+fields=*.*,*.site.-metadata
 ```
 
 Return only the body of the second item (0 based index)
@@ -385,18 +385,12 @@ Return only the body of the second item (0 based index)
 fields=1.body
 ```
 
-Return all fields, but only the first 5 items
+Return all properties, but only the first 5 items
 ```http
 fields=[0..4]   or   items.[0,1,2,3,4]
 ```
 
-Return all items, all fields, but within the media field select only the media that is of type
-image or file
-```http
-fields=*.[*,media.*.[type.[image,file].*]]
-```
-
-Return only the body and tags from all items (the *), but only slug field of the first, second,
+Return only the body and tags from all items (the *), but only slug property of the first, second,
 and third tag (0 based index)
 ```http
 fields=*.body,tags.[0,1,2].[slug]
