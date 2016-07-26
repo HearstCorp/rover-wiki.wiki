@@ -397,7 +397,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
 metadata_schema | Object | A json-schema structure used to validate resources with display types | no
-category | Object/UUID | [Category](#categories) | no
+category | Integer | Display type category (1 = content, 2 = feed) | no
 
 
 ## Files
