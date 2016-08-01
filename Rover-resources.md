@@ -523,6 +523,27 @@ Name | Type | Description |
 **lock_id** | UUID | The unique resource identifier for lock record
 
 
+## Menu items (added in v2.3)
+
+```http
+https://{domain}/v2/menuitems
+```
+
+Properties
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+*id* | UUID | Unique resource identifier | no
+*created_at* | Date | Creation timestamp | yes
+*updated_at* | Date | Last update timestamp | yes
+**site** | UUID | Site UUID - see [[Doorman resources|Doorman resources#sites]]| yes
+**title** | String | Menutitem title | yes
+**url** | String | Menu item URL (absolute or relative) | yes
+target | Integer | Choice of 1: Same window, 2: New window, 3: New tab | yes
+parent | UUID | Parent menu item | yes
+*children* | Array | Children menu items | yes
+
+
 ## Sections
 
 ```http
