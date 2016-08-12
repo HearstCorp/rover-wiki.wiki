@@ -149,11 +149,11 @@ Rather than loading the brands fixtures, you can replace your DB with a copy of 
 
     # export ROVER_DB_HOST=<Rover dev DB host> PGPASSWORD=<Rover dev DB password>
     $ pg_dump -h $ROVER_DB_HOST -O -U mediaos mediaos | gzip > dev_dump.sql.gz
+    $ docker cp dev_dump.sql.gz rover-only-postgres:/tmp/dev_dump.sql.gz
     $ docker exec -it rover-only-postgres bash
     # export PGPASSWORD=password
     # dropdb -U postgres postgres
     # createdb -U postgres postgres
-    # docker cp dev_dump.sql.gz rover-only-postgres:/tmp/dev_dump.sql.gz
     # zcat /tmp/dev_dump.sql.gz | psql postgres postgres
 
 You'll get some errors because the DB user in Docker isn't called `mediaos`; ignore them.
