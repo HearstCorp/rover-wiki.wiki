@@ -55,7 +55,7 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| no
+**site** | Object/UUID | Site object - see [[Brand resources|Brand resources#sites]]| no
 **status** | Integer | See [[Publication status|User guide#publication-status]] | yes
 **display_type** | Integer | [Display type](#display-types) id | yes
 **title** | String | Collection title | yes
@@ -149,14 +149,14 @@ Name | Type | Description | Sortable
 *display_id* | Integer | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**site** | Object | Site object - see [[Brand resources|Brand resources#sites]]| yes
 **status** | Integer | See [[Publication status|User guide#publication-status]] | yes
 **content_type** | Object/UUID | [Content type](#content-types) | no
 **display_type** | Object/UUID | [Display type](#display-types) | no
 **title** | String | Content title | yes
 **slug** | String | Content slug (unique with site) | yes
-**created_by** | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
-last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
+**created_by** | Object/UUID | User object - see [[People resources|People resources#users]]| no
+last_updated_by | Object/UUID | User object - see [[People resources|People resources#users]]| no
 dateline | String | Content date line, i.e. "MOUNTAIN VIEW, Calif. (sfgate.com)" | yes
 body | String | Content body | yes
 description | String | Content Description | no
@@ -170,7 +170,7 @@ sponsor | Object/UUID | [Sponsor](#sponsors) | yes
 section | Object/UUID | [Section](#sections) | yes
 subsection | Object/UUID | [Section](#sections) | yes
 editorial_source | Object/UUID | [Source](#sources) id | yes
-*authors* | Array | Array of associated Profile resources - - see [[Doorman resources|Doorman resources#profiles]] | no
+*authors* | Array | Array of associated Profile resources - - see [[People resources|People resources#profiles]] | no
 *siblings* | Array | Array of associated Content siblings | no
 *categories* | Array |  Array of associated [Category](#categories) resources - see [Content categories](#content-categories) | no
 *collections* | Array | Array of associated [Collection](#collections) resources - see [Content collections](#content-collections) | no
@@ -240,7 +240,7 @@ Name | Type | Description
 *id* | UUID | Unique resource identifier
 *created_at* | Date | Creation timestamp
 **content** | UUID |  Associated [Content](#content) object
-**created_by** | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]
+**created_by** | Object/UUID | User object - see [[People resources|People resources#users]]
 **data** | String | Version data
 **data_type** | String | Version data type
 metadata | Object | Metadata is a JSON object | no
@@ -383,7 +383,7 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**site** | Object/UUID | Site object - see [[Brand resources|Brand resources#sites]]| yes
 **title** | String | Flag title | yes
 **enabled** | String | Boolean 0 or 1 | yes
 notes | String | Flag notes | yes
@@ -403,8 +403,8 @@ Name | Type | Description | Sortable
 *display_id* | Integer | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-site | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
-created_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]]| no
+site | Object/UUID | Site object - see [[Brand resources|Brand resources#sites]]| yes
+created_by | Object/UUID | User object - see [[People resources|People resources#users]]| no
 **filename** | String | File name | yes
 **path** | String | File path | yes
 **default_title** | String | Default title | yes
@@ -487,7 +487,7 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | UUID | Site UUID - see [[Doorman resources|Doorman resources#sites]]| yes
+**site** | UUID | Site UUID - see [[Brand resources|Brand resources#sites]]| yes
 **title** | String | Menutitem title | yes
 **url** | String | Menu item URL (absolute or relative) | yes
 order | Integer | Order in menu - default 0 | yes
@@ -509,7 +509,7 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| no
+**site** | Object/UUID | Site object - see [[Brand resources|Brand resources#users]]| no
 status | Integer | See [[Publication status|User guide#publication-status]] | yes
 **display_type** | Object/UUID | [Display type](#display-types) id | no
 **title** | String | Content title | yes
@@ -583,7 +583,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
 **source_type** | Integer | See [[Source type|User Guide#source-type]] | yes
-**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| no
+**site** | Object/UUID | Site object - see [[Brand resources|Brand resources#users]]| no
 
 
 ## Sponsors
@@ -600,7 +600,7 @@ Name | Type | Description | Sortable
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
-**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**site** | Object/UUID | Site object - see [[Brand resources|Brand resources#users]]| yes
 logo | Object/UUID | [Image](#Images) | yes
 brand | String | Sponsor brand | yes
 url | String | Sponsor URL | yes
@@ -636,7 +636,7 @@ Name | Type | Description | Sortable
 *id* | UUID | Unique resource identifier | no
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
-**site** | Object/UUID | Site object - see [[Doorman resources|Doorman resources#sites]]| yes
+**site** | Object/UUID | Site object - see [[Brand resources|Brand resources#users]]| yes
 **status** | Integer | See [[Publication status|User guide#publication-status]] | yes
 **tag_type** | Object/UUID | [Tag type](#tag-types) | yes
 **display_type** | Object/UUID | [Display type](#display-types) | yes
@@ -831,8 +831,8 @@ display_date | Date | Timestamp when the video was originally uploaded or import
 metadata | Object | Metadata is a JSON object | no
 content | Object/UUID | A related [Content](#content) object | no
 source | UUID | Video source object - see [Video sources](#video-sources) | no
-uploaded_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
-last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
+uploaded_by | Object/UUID | User object - see [[People resources|People resources#users]] | no
+last_updated_by | Object/UUID | User object - see [[People resources|People resources#users]] | no
 *media* | Array | Array of associated VideoMedia resources - see [Video media](#video-media) | no
 *preview_image* | String | The preview image's full URL | no
 *associated_images* | Array | List of associated image full URLs | no
