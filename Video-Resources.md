@@ -46,8 +46,8 @@ display_date | Date | Timestamp when the video was originally uploaded or import
 metadata | Object | Metadata is a JSON object | no
 content | Object/UUID | A related [Content](#content) object | no
 source | UUID | Video source object - see [Video sources](#video-sources) | no
-uploaded_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
-last_updated_by | Object/UUID | User object - see [[Doorman resources|Doorman resources#users]] | no
+uploaded_by | Object/UUID | User object - see [[People resources|People resources#users]] | no
+last_updated_by | Object/UUID | User object - see [[People resources|People resources#users]] | no
 *media* | Array | Array of associated VideoMedia resources - see [Video media](#video-media) | no
 *preview_image* | String | The preview image's full URL | no
 *associated_images* | Array | List of associated image full URLs | no
