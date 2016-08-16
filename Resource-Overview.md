@@ -44,3 +44,11 @@ return this object nested, while write operations and their responses require th
 UUID of the related object. With recursive relations, the nesting will generally only
 be one level deep, i.e. a Category parent that is nested will have it's parent
 represented by an UUID.
+
+---
+
+## Resource groups
+* [[Content|Content resources]]
+* [[Video|Video resources]]
+* [[Brand|Brand resources]]
+* [[People|People resources]]
