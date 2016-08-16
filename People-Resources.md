@@ -1,39 +1,3 @@
-## Authors
-
-```http
-https://{domain}/v1/authors
-```
-
-Properties
-
-Name | Type | Description | Sortable
------| ---- | ----------- | --------
-*id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
-**person** | Object | [Person](#people) object | yes
-**site** | Object | [Site](#sites) object | yes
-**profile** | Object | [Profile](#profiles) object | yes
-
-## Legacy maps
-
-```http
-https://{domain}/v1/legacy-maps
-```
-
-Properties
-
-Name | Type | Description | Sortable
------| ---- | ----------- | --------
-*id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
-legacy_id | Integer | Legacy ID | yes
-user | Object/UUID | User | yes
-person | Object/UUID | Person | yes
-profile | Object/UUID | Profile | yes
-*authors* | Array | Array of associated Profile resources - - see [[Doorman resources|Doorman resources#profiles]] | yes
-
 ## People
 
 ```http
@@ -49,7 +13,25 @@ first_name | String | First name | yes
 last_name | String | Last name | yes
 default_profile | Integer | [Profile](#profiles) id | no
 user | Object | [User](#users) object | no
-*site_profiles* | Array | Array of associated [Profile](#profiles) ids - see [Authors](#authors)
+*site_profiles* | Array | Array of associated [Profile](#profiles) ids
+
+## Authors
+
+```http
+https://{domain}/v1/authors
+```
+
+Properties
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+*id* | UUID4 | Unique resource identifier | yes
+*created_at* | Date | Creation timestamp | no
+*updated_at* | Date | Last update timestamp | no
+**person** | Object | [Person](#people) object | yes
+**site** | Object | [[Site|Brand resources#sites]] object | yes
+**profile** | Object | [Profile](#profiles) object | yes
+
 
 ## Profiles
 
@@ -92,43 +74,6 @@ https://{domain}/v1/profiles/{profileid}/photo
 Accepts a multipart form with the key of upload
 
 
-## Roles
-
-```http
-https://{domain}/v1/roles
-```
-
-Properties
-
-Name | Type | Description | Sortable
------| ---- | ----------- | --------
-*id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
-**name** | String | Role name | yes
-metadata | Object | Metadata is a JSON object | no
-*sites* | Array | Array of [Sites](#sites) that are a part of this role | no
-
-## User Roles
-
-```http
-https://{domain}/v1/user-roles
-```
-
-Properties
-
-Name | Type | Description | Sortable
------| ---- | ----------- | --------
-*id* | UUID4 | Unique resource identifier | yes
-*created_at* | Date | Creation timestamp | no
-*updated_at* | Date | Last update timestamp | no
-last_seen | Date | Last time seen on this site | no
-metadata | Object | Metadata is a JSON object | no
-**user** | Object | [User](#users) object | yes
-**site** | Integer | [Site](#sites) id | yes
-**role** | Integer | [Role](#roles) id | yes
-
-
 ## Users
 
 ```http
@@ -159,6 +104,7 @@ legacy_id | Integer | Legacy identifier | no
 preferred_language | Object/UUID | Legacy identifier | yes
 **roles** | Array | Array of [Roles](#roles) the user has | yes
 
+
 ## User Photo
 
 ```http
@@ -166,3 +112,62 @@ https://{domain}/v1/users/{userid}/photo
 ```
 
 Accepts a multipart form with the key of upload
+
+
+## Roles
+
+```http
+https://{domain}/v1/roles
+```
+
+Properties
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+*id* | UUID4 | Unique resource identifier | yes
+*created_at* | Date | Creation timestamp | no
+*updated_at* | Date | Last update timestamp | no
+**name** | String | Role name | yes
+metadata | Object | Metadata is a JSON object | no
+*sites* | Array | Array of [[Sites|Brand resources#sites]] that are a part of this role | no
+
+
+## User Roles
+
+```http
+https://{domain}/v1/user-roles
+```
+
+Properties
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+*id* | UUID4 | Unique resource identifier | yes
+*created_at* | Date | Creation timestamp | no
+*updated_at* | Date | Last update timestamp | no
+last_seen | Date | Last time seen on this site | no
+metadata | Object | Metadata is a JSON object | no
+**user** | Object | [User](#users) object | yes
+**site** | Integer | [[Site|Brand resources#sites]] id | yes
+**role** | Integer | [Role](#roles) id | yes
+
+
+## Legacy maps
+
+```http
+https://{domain}/v1/legacy-maps
+```
+
+Properties
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+*id* | UUID4 | Unique resource identifier | yes
+*created_at* | Date | Creation timestamp | no
+*updated_at* | Date | Last update timestamp | no
+legacy_id | Integer | Legacy ID | yes
+user | Object/UUID | User | yes
+person | Object/UUID | Person | yes
+profile | Object/UUID | Profile | yes
+*authors* | Array | Array of associated [Profile](#profiles) resources | yes
+
