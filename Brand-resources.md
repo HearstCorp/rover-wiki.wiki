@@ -1,7 +1,7 @@
 ## Brands
 
 ```http
-https://{domain}/v1/brands
+https://{domain}/v2/brands
 ```
 
 Properties
@@ -20,7 +20,7 @@ metadata | Object | Metadata is a JSON object | no
 ## Business Units
 
 ```http
-https://{domain}/v1/business-units
+https://{domain}/v2/business-units
 ```
 
 Properties
@@ -36,7 +36,7 @@ metadata | Object | Metadata is a JSON object | no
 ## Locales
 
 ```http
-https://{domain}/v1/locales
+https://{domain}/v2/locales
 ```
 
 Properties
@@ -54,7 +54,7 @@ url_path | String | Path for url | yes
 ## Pool Types
 
 ```http
-https://{domain}/v1/pool-types
+https://{domain}/v2/pool-types
 ```
 
 Properties
@@ -70,7 +70,7 @@ Name | Type | Description | Sortable
 ## Pools
 
 ```http
-https://{domain}/v1/pools
+https://{domain}/v2/pools
 ```
 
 Properties
@@ -90,7 +90,7 @@ metadata | Object | Metadata is a JSON object | no
 Note: This endpoint cannot be POST'ed to without changing a feature flag in your environment settings file.
 
 ```http
-https://{domain}/v1/sites
+https://{domain}/v2/sites
 ```
 
 Properties
@@ -111,7 +111,7 @@ ad_type | Integer | Tag type (1 - VAST, 2 - IMA) | no
 
 ## Site Pools
 ```http
-https://{domain}/v1/sites/{id}/pools
+https://{domain}/v2/sites/{id}/pools
 ```
 
 Has the same properties as Pool on GET methods. The pool id
