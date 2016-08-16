@@ -11,8 +11,10 @@ Access to the API is over HTTPS only. All data is sent and received as JSON.
 ## Docs
 * [[Development setup|Local development environment]]
 * [[User guide|User guide]]
-* [[Rover resources|Rover resources]]
+* [[Content resources|Content resources]]
+* [[Video resources|Video resources]]
 * [[Doorman resources|Doorman resources]]
 * [[Authentication|Getting-Started-With-Authentication]]
 * [[Feature flags|Feature-Flags]]
 * [[Api Clients|Api-Clients]]
+* [[Text Classification|Text Classification]]
