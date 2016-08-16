@@ -490,6 +490,7 @@ Name | Type | Description | Sortable
 **site** | UUID | Site UUID - see [[Doorman resources|Doorman resources#sites]]| yes
 **title** | String | Menutitem title | yes
 **url** | String | Menu item URL (absolute or relative) | yes
+order | Integer | Order in menu - default 0 | yes
 target | Integer | Choice of 1: Same window, 2: New window, 3: New tab | yes
 parent | UUID | Parent menu item | yes
 *children* | Array | Children menu items | yes
