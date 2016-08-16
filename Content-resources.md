@@ -31,6 +31,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Category title | yes
 parent | Object/UUID | Parent category | no
+iab_code | String | IAB category code | no
 
 
 ### Category content
