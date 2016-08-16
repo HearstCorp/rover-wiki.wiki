@@ -1,7 +1,7 @@
 ## People
 
 ```http
-https://{domain}/v1/people
+https://{domain}/v2/people
 ```
 
 Properties
@@ -18,7 +18,7 @@ user | Object | [User](#users) object | no
 ## Authors
 
 ```http
-https://{domain}/v1/authors
+https://{domain}/v2/authors
 ```
 
 Properties
@@ -36,7 +36,7 @@ Name | Type | Description | Sortable
 ## Profiles
 
 ```http
-https://{domain}/v1/profiles
+https://{domain}/v2/profiles
 ```
 
 Properties
@@ -68,7 +68,7 @@ metadata | Object | Metadata is a JSON object | no
 ## Profile Photo
 
 ```http
-https://{domain}/v1/profiles/{profileid}/photo
+https://{domain}/v2/profiles/{profileid}/photo
 ```
 
 Accepts a multipart form with the key of upload
@@ -77,7 +77,7 @@ Accepts a multipart form with the key of upload
 ## Users
 
 ```http
-https://{domain}/v1/users
+https://{domain}/v2/users
 ```
 
 Properties
@@ -108,7 +108,7 @@ preferred_language | Object/UUID | Legacy identifier | yes
 ## User Photo
 
 ```http
-https://{domain}/v1/users/{userid}/photo
+https://{domain}/v2/users/{userid}/photo
 ```
 
 Accepts a multipart form with the key of upload
@@ -117,7 +117,7 @@ Accepts a multipart form with the key of upload
 ## Roles
 
 ```http
-https://{domain}/v1/roles
+https://{domain}/v2/roles
 ```
 
 Properties
@@ -135,7 +135,7 @@ metadata | Object | Metadata is a JSON object | no
 ## User Roles
 
 ```http
-https://{domain}/v1/user-roles
+https://{domain}/v2/user-roles
 ```
 
 Properties
@@ -155,7 +155,7 @@ metadata | Object | Metadata is a JSON object | no
 ## Legacy maps
 
 ```http
-https://{domain}/v1/legacy-maps
+https://{domain}/v2/legacy-maps
 ```
 
 Properties
