@@ -130,6 +130,22 @@ metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
 
+### Video rights
+
+The `/videos` endpoint accepts the special `rights` and `site_has_rights` filter parameters
+[[as described in the User Guide|User guide#metadata-filtering]].
+
+
+### Video tags
+
+```http
+https://{domain}/v2/videos/{id}/tags
+```
+
+Has the same properties as Tag on GET methods but accepts only the tag id as parameter
+**id** for POST and DELETE operations - i.e. associating a tag resource with a video resource.
+
+
 ## Video playlists
 
 ```http
@@ -153,21 +169,6 @@ tags | Array | Array of tags | no
 limit | Integer | Limit to place on the video query | yes
 **type** | String | Playlist type - 'curated', 'dynamic' | yes
 metadata | Object | JSON object that supports the following lists: video_ids, source_ids, category_ids, tag_ids  | no
-
-### Video rights
-
-The `/videos` endpoint accepts the special `rights` and `site_has_rights` filter parameters
-[[as described in the User Guide|User guide#metadata-filtering]].
-
-
-### Video tags
-
-```http
-https://{domain}/v2/videos/{id}/tags
-```
-
-Has the same properties as Tag on GET methods but accepts only the tag id as parameter
-**id** for POST and DELETE operations - i.e. associating a tag resource with a video resource.
 
 
 ## Video sources
