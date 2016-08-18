@@ -130,7 +130,7 @@ metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
 
-### Video playlists
+## Video playlists
 
 ```http
 https://{domain}/v2/videoplaylists
