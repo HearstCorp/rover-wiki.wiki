@@ -187,19 +187,3 @@ Name | Type | Description | Sortable
 **parent** | UUID | Parent video source | no
 url | String | URL | yes
 site | UUID | Related site | no
-
-
-## Video transcoding presets
-
-```http
-https://{domain}/v2/videotranscodingpresets
-```
-Name | Type | Description | Sortable
------| ---- | ----------- | --------
-*id* | UUID | Unique resource identifier | no
-*created_at* | Date | Creation timestamp | yes
-*updated_at* | Date | Last update timestamp | yes
-**aws_id** | String | Amazon Elastic Transcoder ID | yes
-**title** | String | Title | yes
-**codec** | String | Codec | yes
-**bitrate** | Integer | Bitrate | yes
