@@ -178,6 +178,9 @@ editorial_source | Object/UUID | [Source](#sources) id | yes
 *media* | Array |  Array of associated ContentMedia resources - see [Content media](#content-media) | no
 *tags* | Array | Array of associated [Tag](#tags) resourcess - see [Content tags](#content-tags) | no
 
+####Custom sorting
+By sorting  the virtual field _display_or_updated_date_ it is possible to get resources sorted on a combination of display_date (primary) and and updated_at (secondary). (New in v2.3.4)
+
 
 ### Content authors
 
