@@ -9,10 +9,15 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID4 | Unique resource identifier | yes
+title | String | Title | no
 first_name | String | First name | yes
+middle_name | String | Middle name | no
 last_name | String | Last name | yes
+suffix | String | Suffix | no
+job_title | String | Suffix | yes
 default_profile | Integer | [Profile](#profiles) id | no
 user | Object | [User](#users) object | no
+*photo* | String | Url to photo | no
 *site_profiles* | Array | Array of associated [Profile](#profiles) ids
 
 ## Authors
@@ -85,20 +90,13 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID4 | Unique resource identifier | yes
-first_name | String | First name | yes
-middle_name | String | Middle name | no
-last_name | String | Last name | yes
 **email** | String | Unique email address | yes
 is_active | Boolean | Designates whether user can login | no
 is_staff | Boolean | Gives user active to admin | no
 is_superuser | Boolean | Gives user superuser access | no
 last_login | Date | Last login date of user | no
-*photo* | String | Url to photo | no
 **person** | Object/UUID | [Person](#people) object | yes
 metadata | Object | Metadata is a JSON object | no
-title | String | Title | no
-suffix | String | Suffix | no
-job_title | String | Suffix | yes
 *date_joined* | Date | Date joined timestamp | no
 legacy_id | Integer | Legacy identifier | no
 preferred_language | Object/UUID | Legacy identifier | yes
