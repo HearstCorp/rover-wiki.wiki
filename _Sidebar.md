@@ -2,14 +2,18 @@
 
 [[Development setup|Local development environment]]
 
-[[Feature Flags|Feature Flags]]
-
 [[User guide|User guide]]
 
-[[Rover resources|Rover resources]]
+[[Resources|Resource overview]]
+ * [[Content|Content resources]]
+ * [[Video|Video resources]]
+ * [[Brand|Brand resources]]
+ * [[People|People resources]]
 
-[[Doorman resources|Doorman resources]]
+[[Authentication|Getting-Started-With-Authentication]]
 
-[[Authentication|Getting Started With Authentication]]
+[[Feature flags|Feature-Flags]]
 
 [[Api Clients|Api-Clients]]
+
+[[Text Classification|Text Classification]]
