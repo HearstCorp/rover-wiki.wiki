@@ -20,6 +20,16 @@ user | Object | [User](#users) object | no
 *photo* | String | Url to photo | no
 *site_profiles* | Array | Array of associated [Profile](#profiles) ids
 
+
+## Person Photo
+
+```http
+https://{domain}/v2/people/{personid}/photo
+```
+
+Accepts a multipart form with the key of upload
+
+
 ## Authors
 
 ```http
@@ -101,15 +111,6 @@ metadata | Object | Metadata is a JSON object | no
 legacy_id | Integer | Legacy identifier | no
 preferred_language | Object/UUID | Legacy identifier | yes
 **roles** | Array | Array of [Roles](#roles) the user has | yes
-
-
-## User Photo
-
-```http
-https://{domain}/v2/users/{userid}/photo
-```
-
-Accepts a multipart form with the key of upload
 
 
 ## Roles
