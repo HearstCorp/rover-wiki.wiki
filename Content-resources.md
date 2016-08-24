@@ -318,13 +318,14 @@ POST operation properties
 
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
-**content** | UUID | Unique resource identifier for related content item | no
-image | UUID | Unique resource identifier for content item | no
-video | UUID | Unique resource identifier for content item | no
-file | UUID | Unique resource identifier for content item | no
+**id** | UUID | Unique resource identifier for related image/file/video | no
+**type** | String | Media type - 'image', 'file', 'video' | yes
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
+
+
+**NOTE**: The id parameter is required unless the media type is 'embed'.
 
 
 DELETE operation
