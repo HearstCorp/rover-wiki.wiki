@@ -77,8 +77,8 @@ pinterest_username | String | Instagram username | no
 google_author_id | String | Google author id | no
 subhead | String | Profile subhead | no
 *photo* | String | Url to photo | no
+add_to_new_sites_in | Object | JSON array of brand, unit, and pool UUIDs | no
 metadata | Object | Metadata is a JSON object | no
-
 
 ## Profile Photo
 
@@ -110,6 +110,7 @@ metadata | Object | Metadata is a JSON object | no
 *date_joined* | Date | Date joined timestamp | no
 legacy_id | Integer | Legacy identifier | no
 preferred_language | Object/UUID | Legacy identifier | yes
+add_roles_to_new_sites_in | Object | JSON object mapping role UUIDs to arrays of brand, unit, and pool UUIDs | no
 **roles** | Array | Array of [Roles](#roles) the user has | yes
 
 
@@ -169,4 +170,3 @@ user | Object/UUID | User | yes
 person | Object/UUID | Person | yes
 profile | Object/UUID | Profile | yes
 *authors* | Array | Array of associated [Profile](#profiles) resources | yes
-
