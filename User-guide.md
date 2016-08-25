@@ -246,6 +246,7 @@ Id | Type
 ----- | ----
 **1** | Asset
 **2** | Live Stream
+**3** | 360 VR
 
 Video type will automatically default to 'Asset'
 
