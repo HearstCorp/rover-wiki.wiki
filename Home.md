@@ -20,3 +20,6 @@ Access to the API is over HTTPS only. All data is sent and received as JSON.
 * [[Feature flags|Feature-Flags]]
 * [[Api Clients|Api-Clients]]
 * [[Text Classification|Text Classification]]
+
+## Schema
+![Rover schema](https://raw.githubusercontent.com/wiki/HearstCorp/rover/images/Rover%20schema.png?token=AAASs-y8qedF4bxAQSs6xZPWrrSbuJJkks5XzXjMwA%3D%3D)
