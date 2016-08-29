@@ -163,3 +163,7 @@ You'll get some errors because the DB user in Docker isn't called `mediaos`; ign
 There may be times where you want to reset the database to a clean slate (i.e. remove all data). A django command is available for this: https://docs.djangoproject.com/en/1.9/ref/django-admin/#flush
 
     ./manage.py flush
+
+
+### Database schema
+![Rover schema](https://raw.githubusercontent.com/wiki/HearstCorp/rover/images/Rover%20schema.png?token=AAASs-y8qedF4bxAQSs6xZPWrrSbuJJkks5XzXjMwA%3D%3D)
