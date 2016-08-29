@@ -52,6 +52,3 @@ represented by an UUID.
 * [[Video|Video resources]]
 * [[Brand|Brand resources]]
 * [[People|People resources]]
-
-## Schema
-![Rover schema](https://raw.githubusercontent.com/wiki/HearstCorp/rover/images/Rover%20schema.png?token=AAASs-y8qedF4bxAQSs6xZPWrrSbuJJkks5XzXjMwA%3D%3D)
