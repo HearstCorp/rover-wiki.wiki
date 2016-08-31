@@ -90,7 +90,7 @@ Name | Type | Description | Sortable
 **type** | String | Type | no
 **language** | String | Language | no
 **text** | String | Text content | no
-**video** | UUID | Parent video | no 
+video | UUID | Parent video | no 
 
 
 Video captions can only be listed in the context of their parent video.
