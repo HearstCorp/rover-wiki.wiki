@@ -36,11 +36,11 @@
 
 You should now be able to access rover at [http://rover.docker/](http://rover.docker/)
 
-### Customizing your containers
+## Customizing your containers
 
 You can add a [local `docker-compose.override.yml` file](https://docs.docker.com/compose/extends/) at the root of your repo to export ports or rename containers as needed. 
 
-### Running unit tests
+## Running unit tests
 
     # running the entire suite
     docker-compose run --rm rover-test python manage.py test
@@ -51,17 +51,19 @@ You can add a [local `docker-compose.override.yml` file](https://docs.docker.com
 
 You can pass the `--keepdb` flag when running tests to reuse the test DB and avoid having to wait for migrations to run. However, be sure to run the test suite *without* this flag when you're done to clean up the test DB (unless for some reason your tests clean up after themselves or don't care about existing data.)
 
-### Settings
+## Settings
 
 When using Docker for local development, settings will use the _docker.py_ settings, and NOT _dev.py_
 
-### Authentication
+## Authentication
 
 To enable full authentication for local development, set the ENV variable (case matters):
 
     ROVER_AUTHENTICATION=True
 
-### Useful commands
+To set up Postman to authenticate to rover, see [[Rover authentication with Postman|Rover authentication with Postman]]
+
+## Useful commands
 * Shell access
 
         docker exec -it rover-only sh
@@ -88,7 +90,7 @@ To enable full authentication for local development, set the ENV variable (case 
 
         docker rm -f -v $(docker ps -a -q) && docker rmi -f $(docker images -q) && docker volume rm $(docker volume ls -q)
 
-### Troubleshooting
+## Troubleshooting
 Some basic commands for troubleshooting
 
 * Are all dinghy services running?
@@ -116,7 +118,7 @@ Some basic commands for troubleshooting
 
         docker-compose build --no-cache rover-test
 
-### Fun with the REPL
+## Fun with the REPL
 
 Quick REPL access is available via: 
 
@@ -134,6 +136,7 @@ Add the following to your `docker-compose.override.yml`:
 
 Your `ipython` history should now persist even after you kill the `rover-test` containers and rebuild them.
 
+## DB and data
 
 ### Initial brand data
 
