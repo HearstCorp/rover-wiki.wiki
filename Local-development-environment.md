@@ -3,14 +3,14 @@
 
 ## Quick Start
 
-1. Install Docker for Mac from https://www.docker.com/products/docker#/mac. Don't use `brew` as that results in many misconfigurations. 
+1. Install Docker for Mac from https://www.docker.com/products/docker#/mac. Don't use `brew` as that results in many misconfigurations.
 
 2. Login to quay.io
 
     1. Generate an encrypted password by logging in at https://quay.io, clicking your username in the top right corner, selecting account settings and finally clicking the "Generate Encrypted Password" button.
 
     2. Login with docker - supply the encrypted password you generated in the previous step when prompted
-    
+
             docker login quay.io
 
 3. Start the docker services
@@ -22,23 +22,23 @@
     Add the following lines to the file /etc/resolver/docker (creating the /etc/resolver dir if it doesn't exist)
 
         nameserver 127.0.0.1
-        port 19322    
+        port 19322
 
     Install and start the dinghy http proxy container
 
         docker run -d --restart=always -v /var/run/docker.sock:/tmp/docker.sock:ro -p 80:80 -p 443:443 -p 19322:19322/udp -e DNS_IP=127.0.0.1 -e CONTAINER_NAME=http-proxy --name http-proxy codekitchen/dinghy-http-proxy
 
-    You will now have a container called http-proxy that you can start and stop with 
-        
+    You will now have a container called http-proxy that you can start and stop with
+
         docker start/stop http-proxy
-    
-    
+
+
 
 You should now be able to access rover at [http://rover.docker/](http://rover.docker/)
 
 ## Customizing your containers
 
-You can add a [local `docker-compose.override.yml` file](https://docs.docker.com/compose/extends/) at the root of your repo to export ports or rename containers as needed. 
+You can add a [local `docker-compose.override.yml` file](https://docs.docker.com/compose/extends/) at the root of your repo to export ports or rename containers as needed.
 
 ## Running unit tests
 
@@ -71,7 +71,7 @@ To set up Postman to authenticate to rover, see [[Rover authentication with Post
 * SMTP server for testing
 
     Log in to shell as shown in command above and run the following to get smtp output in stdout
- 
+
         python -m smtpd -n -c DebuggingServer localhost:25
 
 * Delete all docker containers that are not running
@@ -114,17 +114,17 @@ Some basic commands for troubleshooting
         docker-compose pull
         docker-compose up
 
-* Are you unable to run tests via `docker-compose run --rm rover-test python manage.py test`? 
+* Are you unable to run tests via `docker-compose run --rm rover-test python manage.py test`?
 
         docker-compose build --no-cache rover-test
 
 ## Fun with the REPL
 
-Quick REPL access is available via: 
+Quick REPL access is available via:
 
 `docker exec -it rover-only-test python manage.py shell`
 
-However, the `ipython` history isn't saved by default. You can work around this by making `rover-test` a long-lived container, and by mapping its `ipython` dir to your host machine. 
+However, the `ipython` history isn't saved by default. You can work around this by making `rover-test` a long-lived container, and by mapping its `ipython` dir to your host machine.
 
 Add the following to your `docker-compose.override.yml`:
 ````
@@ -169,4 +169,4 @@ There may be times where you want to reset the database to a clean slate (i.e. r
 
 
 ### Database schema
-![Rover schema](https://raw.githubusercontent.com/wiki/HearstCorp/rover/images/Rover%20schema.png?token=AAASs-y8qedF4bxAQSs6xZPWrrSbuJJkks5XzXjMwA%3D%3D)
+![Rover schema](images/Rover_schema.png)
