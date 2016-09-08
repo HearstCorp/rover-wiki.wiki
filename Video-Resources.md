@@ -146,6 +146,28 @@ Has the same properties as Tag on GET methods but accepts only the tag id as par
 **id** for POST and DELETE operations - i.e. associating a tag resource with a video resource.
 
 
+## Video embeds
+
+```http
+https://{domain}/v2/videoembeds
+```
+
+Accepts GET operations. Video embeds are created automatically when Content Media pointing to a Video is associated with a Content record.
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+id | UUID | Unique resource identifier | no
+created_at | Date | Creation timestamp | yes
+updated_at | Date | Last update timestamp | yes
+media | UUID | The embedded media object | no
+page_type | String | The type of related page (e.g. "content") | yes
+page_id | UUID | The ID of the related page | no
+media_type | String | The type of embedded media (e.g. "video") | yes
+media_id | UUID | The ID of the embedded media | no
+metadata | Object | Metadata is a JSON object  | no
+created_by | UUID | Related User | no
+site | UUID | The site this record belongs to | no
+
 ## Video playlists
 
 ```http
