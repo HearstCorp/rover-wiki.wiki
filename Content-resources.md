@@ -91,13 +91,13 @@ POST operation properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
-**type** | String | Media type - 'image', 'file', 'video' | yes
+**type** | String | Media type - 'image', 'file', 'video', 'embed' | yes
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
 
-**NOTE**: The id parameter is required unless the media type is 'embed'.
+**NOTE**: The id parameter is required unless the type parameter is 'embed'.
 
 
 
@@ -319,13 +319,13 @@ POST operation properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
-**type** | String | Media type - 'image', 'file', 'video' | yes
+**type** | String | Media type - 'image', 'file', 'video', 'embed' | yes
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
 
-**NOTE**: The id parameter is required unless the media type is 'embed'.
+**NOTE**: The id parameter is required unless the type parameter is 'embed'.
 
 
 DELETE operation
@@ -553,13 +553,13 @@ POST operation properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
-**type** | String | Media type - 'image', 'file', 'video' | yes
+**type** | String | Media type - 'image', 'file', 'video', 'embed' | yes
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
 
 
-**NOTE**: The id parameter is required unless type parameter is 'embed'
+**NOTE**: The id parameter is required unless the type parameter is 'embed'
 
 
 DELETE operation
@@ -675,7 +675,7 @@ POST operation properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
-**type** | String | Media type - 'image', 'file', 'video' | yes
+**type** | String | Media type - 'image', 'file', 'video', 'embed' | yes
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
