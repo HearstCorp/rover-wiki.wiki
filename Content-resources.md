@@ -91,7 +91,7 @@ POST operation properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 **id** | UUID | Unique resource identifier for related image/file/video | no
-**type** | String | Media type - 'image', 'file', 'video', 'embed' | yes
+**type** | String | Media type - 'image', 'file', 'video', 'playlist', 'embed' | yes
 **role** | Integer | Resource identifier for the purpose (role) - see [[Media Roles|User Guide#media-roles]] | no
 metadata | Object | Metadata is a JSON object  | no
 order    | Integer | The order in which resources will be automatically sorted | no
