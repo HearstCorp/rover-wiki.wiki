@@ -21,7 +21,7 @@ display_id | String | Unique resource identifier | yes
 **title** | String | Title | yes
 description | String | Description | yes
 credit | String | Credit | yes
-rights | Object | Sites that can use the video, see [[Rights|User-guide#rights]] | no
+rights | Object | Entities that can use the video, see [[Rights|User-guide#rights]] | no
 **status** | Integer | See [[Publication status|User Guide#publication-status]] | no
 original_aspect_ratio | String | Original aspect ratio | yes
 resolution | String | Resolution | yes
