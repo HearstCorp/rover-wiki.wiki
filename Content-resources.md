@@ -167,6 +167,7 @@ publish_to | Date | See [[Dates|User Guide#dates]] | yes
 display_date | Date | Used to display specific date in content | yes
 legacy_id | Integer | Legacy identifier | yes
 ad_category | Object/UUID | [Ad category](#ad-categories) | yes
+rights | Object | Entities that can use the content, see [[Rights|User-guide#rights]] | no
 sponsor | Object/UUID | [Sponsor](#sponsors) | yes
 section | Object/UUID | [Section](#sections) | yes
 subsection | Object/UUID | [Section](#sections) | yes
@@ -413,6 +414,7 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 site | Object/UUID | Site object - see [[Brand resources|Brand resources#sites]]| yes
 created_by | Object/UUID | User object - see [[People resources|People resources#users]]| no
+rights | Object | Entities that can use the image, see [[Rights|User-guide#rights]] | no
 **filename** | String | File name | yes
 **path** | String | File path | yes
 **default_title** | String | Default title | yes
