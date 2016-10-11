@@ -147,7 +147,7 @@ Properties
 Name | Type | Description | Sortable
 -----| ---- | ----------- | --------
 *id* | UUID | Unique resource identifier | no
-*display_id* | Integer | Unique resource identifier | no
+*display_id* | Integer | Unique resource identifier | yes
 *created_at* | Date | Creation timestamp | yes
 *updated_at* | Date | Last update timestamp | yes
 **site** | Object | Site object - see [[Brand resources|Brand resources#sites]]| yes
