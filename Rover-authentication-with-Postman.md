@@ -19,6 +19,8 @@ Authorization | {{authClient}}
 Timestamp | {{authTimestamp}} 
 Signature | {{authSignature}} 
 
+Note: the values in {{ }} braces are not placeholders - they are the literal values you should add.
+
 ## Add signature pre-request script
 Paste the following code in the Pre-request Script tab
 
