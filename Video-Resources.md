@@ -162,6 +162,7 @@ updated_at | Date | Last update timestamp | yes
 media | UUID | The embedded media object | no
 page_type | String | The type of related page (content,collection,section,tag) | yes
 page_id | UUID | The ID of the related page | no
+external_page_id | String | Id of the related page from an external content source | no
 media_type | String | The type of embedded media (video,videoplaylist) | yes
 media_id | UUID | The ID of the embedded media | no
 metadata | Object | Metadata is a JSON object  | no
