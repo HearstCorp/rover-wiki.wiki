@@ -24,6 +24,7 @@ credit | String | Credit | yes
 rights | Object | Entities that can use the video, see [[Rights|User-guide#rights]] | no
 **status** | Integer | See [[Publication status|User Guide#publication-status]] | no
 original_aspect_ratio | String | Original aspect ratio | yes
+nearest_aspect_ratio | String | Nearest aspect ratio | yes
 resolution | String | Resolution | yes
 filesize | Integer | Filesize | yes
 duration | Integer | Duration | yes
