@@ -158,6 +158,7 @@ Name | Type | Description | Sortable
 **slug** | String | Content slug (unique with site) | yes
 **created_by** | Object/UUID | User object - see [[People resources|People resources#users]]| no
 last_updated_by | Object/UUID | User object - see [[People resources|People resources#users]]| no
+saved_by | UUIDs array | Author Uuids| no
 dateline | String | Content date line, i.e. "MOUNTAIN VIEW, Calif. (sfgate.com)" | yes
 body | String | Content body | yes
 description | String | Content Description | no
