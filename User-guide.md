@@ -289,7 +289,7 @@ Filter | Description | Example
 **:not-like** | Param does not partially match value | param:not-like=value
 **:in** | Param matches any of the supplied values | param:in=value1,value2,value3
 **:not-in** | Param does not match any of the supplied values | param:not-in=value1,value2,value3
-**:null** | Param is or is not null. Only accepts `true` or `false`. | param:null=true *or* param:null=false
+**:null** | Param is or is not null. Only accepts `true` or `false`. Also works when checking if a record has a many-to-many association (e.g. does content have categories?) | param:null=true *or* param:null=false
 **:gt**	| Param is greater than value | param:gt=value
 **:gte** | Param is greater than or equal to value | param:gt=value
 **:lt**	| Param is less than value | param:lt=value
