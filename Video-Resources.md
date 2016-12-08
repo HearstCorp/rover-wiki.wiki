@@ -191,7 +191,7 @@ description | String | Description | yes
 source | UUID | Related VideoSource | no
 tags | Array | Array of tags | no
 limit | Integer | Limit to place on the video query | yes
-**type** | String | Playlist type - 'curated', 'dynamic' | yes
+**type** | Integer | Playlist type - 0 = 'curated', 1 = 'dynamic' | yes
 metadata | Object | JSON object that supports the following lists: video_ids, source_ids, category_ids, tag_ids  | no
 site | UUID | Related Site | yes
 is_disabled | Boolean | Whether playlist is disabled | yes
