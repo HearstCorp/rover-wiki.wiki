@@ -1,6 +1,7 @@
 [[Home|Home]]
 
 [[Development setup|Local development environment]]
+ * [[Postman Setup|Rover authentication with Postman]]
 
 [[User guide|User guide]]
 
