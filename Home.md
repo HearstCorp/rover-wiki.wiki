@@ -10,6 +10,7 @@ Access to the API is over HTTPS only. All data is sent and received as JSON.
 
 ## Docs
 * [[Development setup|Local development environment]]
+ * [[Postman Setup|Rover-authentication-with-Postman]]
 * [[User guide|User guide]]
 * [[Resources|Resource overview]]
  * [[Content|Content resources]]
