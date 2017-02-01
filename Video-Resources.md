@@ -169,6 +169,10 @@ media_id | UUID | The ID of the embedded media | no
 metadata | Object | Metadata is a JSON object  | no
 created_by | UUID | Related User | no
 site | UUID | The site this record belongs to | no
+ads_disabled | Boolean | Are ads disabled? | yes
+autoplay | Boolean | Is autoplay enabled? | yes
+mute | Boolean | Is the video or playlist muted? | yes
+aspect_ratio | String | The aspect ratio to force the video or playlist into | yes
 
 ## Video playlists
 
