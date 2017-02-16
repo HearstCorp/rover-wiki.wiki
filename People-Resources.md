@@ -27,7 +27,7 @@ user | Object | [User](#users) object | no
 https://{domain}/v2/people/{personid}/photo
 ```
 
-Accepts a multipart form with the key of upload
+Accepts a POST request with a multipart form with the key of upload
 
 
 ## Authors
@@ -86,7 +86,7 @@ metadata | Object | Metadata is a JSON object | no
 https://{domain}/v2/profiles/{profileid}/photo
 ```
 
-Accepts a multipart form with the key of upload
+Accepts a POST request with a multipart form with the key of upload
 
 
 ## Users
