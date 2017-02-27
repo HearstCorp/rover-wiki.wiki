@@ -115,7 +115,6 @@ Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
 
 The response encapsulates the resource in a **data** object
 
-
 ## Errors
 Error responses are encapsulated in an **errors** array and provide various amount of information
 based on error type
@@ -220,6 +219,12 @@ GET https://{domain}/v2/content?page=3&page_size=10
 By usings the **prev** and **next** objects in the **links** section of the response the client
 can traverse between pages in a simple way.
 
+## Result counts
+By default, in addition to the `result_count` property that gives the number of resources in that page of the response, the `meta` section of the response contains `count` and (for legacy reasons) `total_count` properties which both give the total number of requested resources that could be paged through. This can be expensive to calculate, and can be disabled per-request by passing a `count=no` querystring parameter. 
+
+_You should definitely include that parameter if you don't need the total result count._ If you are paging through results and need it to know how many pages there will be, at least disable it on requests for pages 2 and later.
+
+And in requests where you do need the total result count, please include a `count=yes` querystring parameter even though that's the default, so that we can someday switch the default to `off`.
 
 ## Media Roles
 Media related to Content, Tags, Collections, and Sections can also be assigned to roles (i.e the image for the content body)
@@ -396,4 +401,3 @@ and third tag (0 based index)
 ```http
 fields=*.body,tags.[0,1,2].[slug]
 ```
-
