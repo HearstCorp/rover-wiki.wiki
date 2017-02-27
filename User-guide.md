@@ -220,7 +220,7 @@ By usings the **prev** and **next** objects in the **links** section of the resp
 can traverse between pages in a simple way.
 
 ## Result counts
-By default, in addition to the `result_count` property that gives the number of resources in that page of the response, the `meta` section of the response contains `count` and (for legacy reasons) `total_count` properties which both give the total number of requested resources that could be paged through. This can be expensive to calculate, and can be disabled per-request by passing a `count=no` querystring parameter. 
+By default, in addition to the `result_count` property that gives the number of resources in that page of the response, the `meta` section of the response contains `count` and (for legacy reasons) `total_count` properties which both give the total number of requested resources that could be paged through. This can be slow to calculate, and can be disabled per-request by passing a `count=no` querystring parameter. 
 
 _You should definitely include that parameter if you don't need the total result count._ If you are paging through results and need it to know how many pages there will be, at least disable it on requests for pages 2 and later.
 
