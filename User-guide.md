@@ -316,19 +316,22 @@ Filter | Description | Example
 **:not** | Param does not match value | param:not=value
 **:contains** | Exact key membership match | metadata:contains=key1,key2,...,keyN
 **:not-contains** | Key membership mismatch | metadata:not-contains=key1,key2,...,keyN
+**:contains-any** | Key membership intersection | metadata:contains-any=key1,key2,...,keyN
+**:not-contains-any** | Key membership disjoint | metadata:not-contains-any=key1,key2,...,keyN
 
 
 **NOTES:** 
 
-- `:contains` and `:not-contains` only supports top level key membership. It does
+- `:contains` and `:not-contains` and their `-any` variants only support top level key membership. They do
 **NOT** support nested keys. Filtering for a key within a hash, will not work.
 
-- `:contains` and `:not-contains` filters support multiple key membership. What this 
-means is that you'll be able to supply more than 1 key and will return all objects have **ALL**
-the comma-separated specified keys within `metadata`.
+- `:contains` and `:not-contains` filters test for multiple-key membership, so you can supply more than one key and the filter will return all objects that have **ALL** the comma-separated specified keys in their `metadata`. E.g: `metadata:contains=key1,key2,...,keyN` will return all objects whose `metadata` contains 
+`key1` **AND** `key2` **AND** ... `keyN`
 
-- E.g: `metadata:contains=key1,key2,...,keyN` will return all objects whose metadata contains 
-key1 **AND** key2 **AND** ... keyN
+- `:contains-any` and `:not-contains-any` test for multiple-key intersection. What this 
+means is that you can supply more than one key and the filter will return all objects that have **ANY** of
+the comma-separated specified keys in their `metadata`. E.g: `metadata:contains-any=key1,key2,...,keyN` will return all objects whose `metadata` contains 
+`key1` **OR** `key2` **OR** ... `keyN`, and `metadata:not-contains-any=key1,key2,...,keyN` will return all objects whose `metadata` doesn't contain **ANY** of those keys.
 
 - `metadata` and `metadata_schema` are traversed using dot notation only for `=` and `:not` operators.
 E.g: `?metadata.foo.bar.baz=quux`
