@@ -224,6 +224,8 @@ By default, in addition to the `result_count` property that gives the number of 
 
 _You should definitely include that parameter if you don't need the total result count._ If you are paging through results and need it to know how many pages there will be, at least disable it on requests for pages 2 and later.
 
+Note that when you pass in `count=no`, the response's `links` section will _always_ include a `next` URL, even if there are no more results; if you are paging through results and didn't get the `count` with page 1 then you'll have to be prepared to stop when you get a `404`.
+
 And in requests where you do need the total result count, please include a `count=yes` querystring parameter even though that's the default, so that we can someday switch the default to `off`.
 
 ## Media Roles
