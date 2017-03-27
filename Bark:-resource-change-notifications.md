@@ -60,4 +60,4 @@ networks:
       name: vpc
 ```
 
-and then add that `networks` section to your project's `docker-compose.override.yml` file, so its services join the same network. You'll need to export those `AWS` keys in your environment before running `docker-compose up`.
+and then add that `networks` section to your project's `docker-compose.override.yml` file, so its services join the same network. You'll need to export those `AWS` keys in your environment before running `docker-compose up`, and create the `dispatchr-saved-models` topic in your account.
