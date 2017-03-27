@@ -4,6 +4,7 @@
  * [[Postman Setup|Rover authentication with Postman]]
 
 [[User guide|User guide]]
+ * 
 
 [[Resources|Resource overview]]
  * [[Content|Content resources]]
@@ -15,6 +16,6 @@
 
 [[Feature flags|Feature-Flags]]
 
-[[Api Clients|Api-Clients]]
+[[Rover API Clients|Api-Clients]]
 
 [[Text Classification|Text Classification]]
