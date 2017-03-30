@@ -4,7 +4,6 @@
  * [[Postman Setup|Rover authentication with Postman]]
 
 [[User guide|User guide]]
- * 
 
 [[Resources|Resource overview]]
  * [[Content|Content resources]]
