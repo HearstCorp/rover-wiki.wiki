@@ -36,9 +36,6 @@ services:
     depends_on:
       - dispatchr
 
-  rover-rq-redis:
-    container_name: rover-rq-redis
-
   dispatchr:
     container_name: dispatchr
     image: quay.io/hearst/dispatchr
