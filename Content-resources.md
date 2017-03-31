@@ -417,8 +417,8 @@ site | Object/UUID | Site object - see [[Brand resources|Brand resources#sites]]
 created_by | Object/UUID | User object - see [[People resources|People resources#users]]| no
 rights | Object | Entities that can use the image, see [[Rights|User-guide#rights]] | no
 **filename** | String | File name | yes
-**path** | String | File path | yes
-**default_title** | String | Default title | yes
+path | String | File path | yes
+default_title | String | Default title | yes
 width | Integer | Width | yes
 height | Integer | Height | yes
 metadata | Object | Metadata is a JSON object | no
