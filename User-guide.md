@@ -359,7 +359,7 @@ Rover provides a DSL for shaping the content of the response for list and detail
 * Are passed in using the fields parameter
 
 
-Sel | Description
+Selector | Description
 --- | -----------
 + | Denotes inclusion, it is implied if missing
 - | Denotes exclusion
