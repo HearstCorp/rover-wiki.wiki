@@ -19,7 +19,7 @@ Other services can post-process new and changed Rover resources by subscribing S
 
 ## Docker
 
-As of 27 Mar 2017, Bark is merged into the `develop` branch, but feature-flagged off in all environments. If you'd like to start using it in your service, you can turn it on in your Rover repo's `docker-compose.override.yml` file:
+As of 3 Apr 2017, Bark is merged into the `develop` and `staging` branches, but feature-flagged off in all environments. If you'd like to start using it in your service, you can turn it on in your Rover repo's `docker-compose.override.yml` file:
 
 ```yaml
 version: '2'
