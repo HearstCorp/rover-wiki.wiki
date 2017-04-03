@@ -361,9 +361,9 @@ Rover provides a DSL for shaping the content of the response for list and detail
 
 Selector | Description
 --- | -----------
-+ | Denotes inclusion, it is implied if missing
-- | Denotes exclusion
-* | Wildcard - will match everything
+&plus; | Denotes inclusion, it is implied if missing
+&dash; | Denotes exclusion
+&ast; | Wildcard - will match everything
 [ ] | Allow grouping of selectors
 . | A separator to denote a level change
 , | Separates a list of values
