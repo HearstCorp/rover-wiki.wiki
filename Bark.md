@@ -1,3 +1,5 @@
+## Resource change notifications
+
 When a resource is created, changed, or deleted, Rover publishes a notification to that resource's SNS topic. For example, calling Rover like
 ```sh
 curl -sk -X PATCH -d '{"title": "New Title"}' -H 'Content-Type: application/json' \
