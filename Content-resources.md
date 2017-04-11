@@ -15,6 +15,24 @@ Name | Type | Description | Sortable
 prefix | String | Ad category prefix | yes
 parent | Object/UUID | Parent ad category | no
 
+## Campaigns
+
+```http
+https://{domain}/v2/campaigns
+```
+
+Properties
+
+Name | Type | Description | Sortable
+-----| ---- | ----------- | --------
+*id* | UUID | Unique resource identifier | no
+*created_at* | Date | Creation timestamp | yes
+*updated_at* | Date | Last update timestamp | yes
+**title** | String | Campaign title | yes
+**campaign_id** | String | Campaign id | yes
+*start_date* | Date | Campaign start date | yes
+*end_date* | Date | Campaign end date | yes
+is_active | Boolean | Campaign state | yes
 
 ## Categories
 
@@ -613,6 +631,7 @@ Name | Type | Description | Sortable
 **title** | String | Title | yes
 **site** | Object/UUID | Site object - see [[Brand resources|Brand resources#users]]| yes
 logo | Object/UUID | [Image](#Images) | yes
+campaign | Object/UUID | [Campaign](#Campaigns) | yes
 brand | String | Sponsor brand | yes
 url | String | Sponsor URL | yes
 tracking_pixel | String | Tracking pixel name | yes
