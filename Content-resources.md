@@ -630,8 +630,8 @@ Name | Type | Description | Sortable
 *updated_at* | Date | Last update timestamp | yes
 **title** | String | Title | yes
 **site** | Object/UUID | Site object - see [[Brand resources|Brand resources#users]]| yes
-logo | Object/UUID | [Image](#Images) | yes
-campaign | Object/UUID | [Campaign](#Campaigns) | yes
+logo | Object/UUID | [Image](#images) | yes
+campaign | Object/UUID | [Campaign](#campaigns) | yes
 brand | String | Sponsor brand | yes
 url | String | Sponsor URL | yes
 tracking_pixel | String | Tracking pixel name | yes
