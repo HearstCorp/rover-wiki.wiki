@@ -17,7 +17,7 @@ will result in any subscriber to the Video model's topic getting a message like
 
 Other services can post-process new and changed Rover resources by subscribing SQS queues to these topics, rather than by querying Rover periodically.
 
-![bark data flow w rq - bark data flow-4](https://cloud.githubusercontent.com/assets/4787/24060050/daa6cc28-0b27-11e7-8c5c-a95f6ffacea7.png)
+![bark data flow w rq - bark data flow-4](https://cloud.githubusercontent.com/assets/4787/25053810/91199ade-2127-11e7-9e58-18cf26ffdb08.png)
 
 ## Docker
 
