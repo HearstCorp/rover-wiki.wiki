@@ -1,5 +1,7 @@
 ## Prerequisites
 - A quay.io account and access to the Hearst org (ask a DevOps engineer for access)
+- When you receive the invitation link. Click *Create Account* then you can connect your GitHub to your new account.
+**Note:** Do not sign in with your GitHub.
 
 ## Quick Start
 
@@ -9,9 +11,14 @@
 
     1. Generate an encrypted password by logging in at https://quay.io, clicking your username in the top right corner, selecting account settings and finally clicking the "Generate Encrypted Password" button.
 
-    2. Login with docker - supply the encrypted password you generated in the previous step when prompted
+3. Login with docker - supply the encrypted password you generated in the previous step when prompted
 
-            docker login quay.io
+        docker login quay.io
+
+OR
+
+
+        docker login -u="your_username" -p="your_encrtyped_password" quay.io
 
 3. Start the docker services
 
